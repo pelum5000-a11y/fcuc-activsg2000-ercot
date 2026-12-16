@@ -1,0 +1,6 @@
+day,growth,case,status,cost_k,gap_pct,spill_MWh,min_inertia_GWs,hours_below_120,hours_below_105,hours_below_100,mean_units_on,unserved_MWh,solve_s,scenario
+2025-03-06,1.0,UC,Optimal,5480.6,0.049,141.5,126.5,0,0,0,69.0,0.0,284,A
+2025-03-06,1.0,FCUC Hmin=105 k_em=0,Optimal,5480.6,0.049,451.5,126.8,0,0,0,70.5,0.0,174,A
+2025-03-06,1.0,FCUC Hmin=120 k_em=0,Optimal,5483.2,0.1,184.6,126.9,0,0,0,70.6,0.0,178,A
+2025-03-06,1.0,FCUC Hmin=120 k_em=1,Optimal,5481.0,0.058,201.1,145.7,0,0,0,71.1,0.0,158,A
+2025-03-06,1.0,FCUC Hmin=120 k_em=2,Optimal,5480.1,0.039,39.8,161.8,0,0,0,71.1,0.0,147,A
