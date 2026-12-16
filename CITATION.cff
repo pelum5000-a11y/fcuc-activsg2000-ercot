@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Frequency-constrained unit commitment on ACTIVSg2000 with 2025 ERCOT data"
+authors:
+  - family-names: "Aluko-Olokun"
+    given-names: "Pelumi Peter"
+    affiliation: "Sheffield, United Kingdom"
+version: "1.0.0"
+date-released: "2026-12-16"
+license: MIT
+keywords:
+  - frequency-constrained unit commitment
+  - synthetic inertia
+  - ERCOT
+  - ACTIVSg2000
