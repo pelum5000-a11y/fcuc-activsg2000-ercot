@@ -1,0 +1,11 @@
+day,scenario,growth,case,status,cost_k,gap_pct,spill_MWh,min_inertia_GWs,hours_below_120,hours_below_105,hours_below_100,mean_units_on,unserved_MWh,solve_s,E1_gen_trip_hours_over_limit,E1_gen_trip_max_MW,E1_gen_trip_hours_binding,E2_fault_IBR_trip_hours_over_limit,E2_fault_IBR_trip_max_MW,E2_fault_IBR_trip_hours_binding,E3_load_loss_hours_over_limit,E3_load_loss_max_MW,E3_load_loss_hours_binding,E4_large_load_loss_hours_over_limit,E4_large_load_loss_max_MW,E4_large_load_loss_hours_binding,min_down_response_MW
+2025-04-05,B,1.0,UC phi=0.0,Optimal,5378.2,0.064,0.0,71.3,24,24,24,46.7,0.0,56,24,2750,0,0,1354,0,0,1500,0,24,3800,24,21499
+2025-04-05,B,1.0,UC phi=0.1,Optimal,5378.2,0.064,0.0,71.3,24,24,24,46.7,0.0,49,24,2750,0,24,3821,2,0,1500,0,24,3800,22,21499
+2025-04-05,B,1.0,FCUC load loss 1500 phi=0.0 k_em=0,Optimal,5604.5,0.079,0.0,100.2,24,24,0,55.2,0.0,4,0,2750,0,0,1354,0,0,1500,0,24,3800,24,20690
+2025-04-05,B,1.0,FCUC load loss 1500 phi=0.0 k_em=4,Optimal,5378.9,0.077,0.0,145.4,0,0,0,48.6,0.0,84,0,2750,0,0,1354,0,0,1500,0,0,3800,24,21514
+2025-04-05,B,1.0,FCUC load loss 1500 phi=0.1 k_em=0,Optimal,6064.1,0.05,16.5,116.7,8,0,0,72.7,0.0,42,0,2750,0,0,3821,2,0,1500,0,22,3800,22,20336
+2025-04-05,B,1.0,FCUC load loss 1500 phi=0.1 k_em=4,Optimal,5407.0,0.081,0.0,147.3,0,0,0,49.2,0.0,120,0,2750,0,0,3821,5,0,1500,0,0,3800,19,21576
+2025-04-05,B,1.0,FCUC load loss 3800 phi=0.0 k_em=0,Optimal,6314.7,0.081,0.0,138.2,0,0,0,82.9,0.0,101,0,2750,0,0,1354,0,0,1500,0,0,3800,24,19856
+2025-04-05,B,1.0,FCUC load loss 3800 phi=0.0 k_em=4,Optimal,5378.9,0.078,0.0,145.4,0,0,0,48.7,0.0,100,0,2750,0,0,1354,0,0,1500,0,0,3800,24,21484
+2025-04-05,B,1.0,FCUC load loss 3800 phi=0.1 k_em=0,Optimal,6313.8,0.048,0.2,138.2,0,0,0,82.8,0.0,83,0,2750,0,0,3821,2,0,1500,0,0,3800,22,19862
+2025-04-05,B,1.0,FCUC load loss 3800 phi=0.1 k_em=4,Optimal,5407.3,0.09,0.0,147.3,0,0,0,49.3,0.0,87,0,2750,0,0,3821,5,0,1500,0,0,3800,19,21542
