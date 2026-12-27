@@ -1,0 +1,8 @@
+cls,start_per_MW,min_up_h,min_down_h,ramp_frac_h,rts_gmlc_unit
+gas_CT,79.33,2.2,2.2,4.036,113_CT_1
+gas_CC,49.67,8.0,4.5,0.7,107_CC_1
+coal_76,135.22,8.0,4.0,1.579,101_STEAM_3
+coal_155,101.44,8.0,8.0,1.161,115_STEAM_3
+coal_350,61.09,24.0,48.0,0.686,123_STEAM_3
+nuclear,0.0,24.0,48.0,3.0,121_NUCLEAR_1
+hydro,0.0,0.0,0.0,99.0,none (no start cost or limits)
