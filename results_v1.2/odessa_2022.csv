@@ -1,0 +1,4 @@
+case,inertia_GWs,governor_MW,load_resources_MW,loss_MW,model_drop_Hz,model_low_Hz,model_t_low_s,measured_drop_Hz,measured_low_Hz,measured_t_low_s
+ERCOT figures,310.669,1227.0,1116,2519.0,0.392,59.613,3.665,0.305,59.7,3.0
+"NERC loss of 2,555 MW",310.669,1227.0,1116,2555.0,0.4,59.605,3.965,0.305,59.7,3.0
+"governor reserve 2,300 MW",310.669,2300.0,1116,2519.0,0.34,59.665,2.29,0.305,59.7,3.0

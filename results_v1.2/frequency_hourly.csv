@@ -1,0 +1,1657 @@
+day,case,hour,E1_low_Hz,E2_low_Hz,E2_loss_MW,FFR_MW
+2025-03-06,v1.1 costs | conventional,0,59.2287,59.1016,2964.0526,0.0
+2025-03-06,v1.1 costs | conventional,1,59.1451,58.8604,3150.6162,0.0
+2025-03-06,v1.1 costs | conventional,2,59.0988,58.7163,3243.4637,0.0
+2025-03-06,v1.1 costs | conventional,3,59.0883,58.6808,3266.7546,0.0
+2025-03-06,v1.1 costs | conventional,4,59.1094,58.737,3236.2002,0.0
+2025-03-06,v1.1 costs | conventional,5,59.1403,58.7643,3255.6223,0.0
+2025-03-06,v1.1 costs | conventional,6,59.1999,58.8288,3284.7556,0.0
+2025-03-06,v1.1 costs | conventional,7,59.286,58.9691,3269.9127,0.0
+2025-03-06,v1.1 costs | conventional,8,59.2366,58.6213,3597.8004,0.0
+2025-03-06,v1.1 costs | conventional,9,59.0906,57.8485,4125.0419,0.0
+2025-03-06,v1.1 costs | conventional,10,58.9424,57.4295,4287.6041,0.0
+2025-03-06,v1.1 costs | conventional,11,58.8675,57.3426,4271.9716,0.0
+2025-03-06,v1.1 costs | conventional,12,58.883,57.3808,4240.075,0.0
+2025-03-06,v1.1 costs | conventional,13,58.801,57.3066,4204.9413,0.0
+2025-03-06,v1.1 costs | conventional,14,58.8552,57.4351,4152.833,0.0
+2025-03-06,v1.1 costs | conventional,15,58.8551,57.4517,4139.648,0.0
+2025-03-06,v1.1 costs | conventional,16,58.8573,57.4597,4141.4639,0.0
+2025-03-06,v1.1 costs | conventional,17,58.9322,57.5492,4152.2014,0.0
+2025-03-06,v1.1 costs | conventional,18,59.0855,58.0939,3873.106,0.0
+2025-03-06,v1.1 costs | conventional,19,59.2024,58.5985,3556.6664,0.0
+2025-03-06,v1.1 costs | conventional,20,59.2244,58.6405,3549.5607,0.0
+2025-03-06,v1.1 costs | conventional,21,59.2074,58.6124,3551.9292,0.0
+2025-03-06,v1.1 costs | conventional,22,59.1812,58.566,3552.2451,0.0
+2025-03-06,v1.1 costs | conventional,23,59.111,58.4482,3557.298,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=0",0,59.2888,59.1703,2964.0526,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=0",1,59.2856,59.0301,3150.6162,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=0",2,59.2831,58.9459,3243.4637,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=0",3,59.2829,58.925,3266.7546,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=0",4,59.2838,58.9543,3236.2002,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=0",5,59.2883,58.9486,3255.6223,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=0",6,59.2973,58.9521,3284.7556,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=0",7,59.3123,59.001,3269.9127,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=0",8,59.3149,58.7204,3597.8004,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=0",9,59.3123,57.9991,4125.0419,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=0",10,59.3166,57.7761,4287.6041,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=0",11,59.3036,57.6659,4271.9716,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=0",12,59.3014,57.707,4226.4849,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=0",13,59.4106,59.0302,4166.6512,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=0",14,59.2972,57.7845,4152.833,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=0",15,59.4108,59.0572,4139.648,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=0",16,59.403,58.8981,4141.4639,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=0",17,59.3855,58.7008,4152.2014,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=0",18,59.3037,58.3019,3873.106,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=0",19,59.3075,58.7312,3556.6664,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=0",20,59.3105,58.751,3549.5607,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=0",21,59.3086,58.7412,3551.9292,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=0",22,59.3045,58.7227,3552.2451,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=0",23,59.2962,58.6802,3557.298,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=0",0,59.3367,59.2352,2963.0816,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=0",1,59.3699,59.1758,3148.5364,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=0",2,59.3857,59.1441,3243.4637,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=0",3,59.3868,59.1357,3266.7546,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=0",4,59.3845,59.1474,3236.2002,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=0",5,59.3878,59.1475,3255.6223,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=0",6,59.4003,59.1548,3284.7556,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=0",7,59.4067,59.1816,3269.9127,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=0",8,59.4522,59.0902,3597.8004,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=0",9,59.5032,58.9165,4103.7041,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=0",10,59.4925,58.9385,3998.8647,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=0",11,59.4843,58.9497,3947.6512,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=0",12,59.481,58.9602,3901.9487,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=0",13,59.4754,58.9673,3862.4708,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=0",14,59.4742,58.969,3855.2578,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=0",15,59.4742,58.9689,3855.2578,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=0",16,59.4775,58.9643,3874.8177,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=0",17,59.4825,58.9568,3912.3783,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=0",18,59.4782,58.9799,3866.1437,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=0",19,59.4452,59.0898,3556.6664,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=0",20,59.445,59.0968,3549.5607,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=0",21,59.4446,59.093,3551.9292,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=0",22,59.4424,59.0847,3552.2451,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=0",23,59.4397,59.0682,3557.298,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=4",0,59.4194,59.3082,2964.0526,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=4",1,59.3993,59.1604,3150.6162,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=4",2,59.3897,59.0726,3243.4637,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=4",3,59.3884,59.0472,3266.7546,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=4",4,59.3912,59.0818,3236.2002,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=4",5,59.4065,59.0893,3255.6223,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=4",6,59.4322,59.114,3284.7556,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=4",7,59.4673,59.1925,3269.9127,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=4",8,59.4522,58.8161,3597.8004,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=4",9,59.4042,58.0075,4125.0419,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=4",10,59.3573,57.6834,4287.6041,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=4",11,59.3303,57.6686,4271.9716,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=4",12,59.3295,57.6882,4240.075,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=4",13,59.3126,57.7061,4204.9413,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=4",14,59.3275,57.7877,4152.833,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=4",15,59.3291,57.8087,4139.648,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=4",16,59.3316,57.8186,4141.4639,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=4",17,59.3589,57.8338,4152.2014,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=4",18,59.4088,58.3108,3873.106,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=4",19,59.4487,58.8302,3556.6664,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=4",20,59.459,58.8606,3549.5607,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=4",21,59.4533,58.8455,3551.9292,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=4",22,59.4424,58.8168,3552.2451,0.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=4",23,59.4204,58.7521,3557.298,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=4",0,59.4353,59.3362,2964.0526,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=4",1,59.4286,59.2374,3150.6162,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=4",2,59.4215,59.1833,3243.4637,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=4",3,59.4253,59.1753,3266.7546,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=4",4,59.4249,59.1907,3236.2002,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=4",5,59.4375,59.2032,3255.6223,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=4",6,59.4652,59.2354,3284.7556,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=4",7,59.4968,59.2983,3269.9127,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=4",8,59.492,59.148,3597.8004,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=4",9,59.4928,58.8856,4125.0419,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=4",10,59.5045,58.8066,4284.5964,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=4",11,59.5029,58.8043,4270.1433,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=4",12,59.4983,58.8163,4219.9735,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=4",13,59.4955,58.813,4204.9413,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=4",14,59.4914,58.8329,4152.833,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=4",15,59.491,58.8415,4139.648,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=4",16,59.4879,58.8458,4123.0145,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=4",17,59.4894,58.8425,4146.645,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=4",18,59.4804,58.9798,3873.106,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=4",19,59.4893,59.155,3556.6664,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=4",20,59.5,59.1796,3549.5607,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=4",21,59.4934,59.1666,3551.9292,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=4",22,59.4846,59.1462,3552.2451,0.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=4",23,59.4701,59.1112,3557.298,0.0
+2025-03-06,full fuel curve | conventional,0,59.2094,59.0805,2964.0526,0.0
+2025-03-06,full fuel curve | conventional,1,59.1349,58.846,3150.6162,0.0
+2025-03-06,full fuel curve | conventional,2,59.0829,58.6952,3243.4637,0.0
+2025-03-06,full fuel curve | conventional,3,59.0729,58.661,3266.7546,0.0
+2025-03-06,full fuel curve | conventional,4,59.0911,58.715,3236.2002,0.0
+2025-03-06,full fuel curve | conventional,5,59.1202,58.7378,3255.6223,0.0
+2025-03-06,full fuel curve | conventional,6,59.1833,58.8073,3284.7556,0.0
+2025-03-06,full fuel curve | conventional,7,59.2683,58.9484,3269.9127,0.0
+2025-03-06,full fuel curve | conventional,8,59.2223,58.6037,3597.8004,0.0
+2025-03-06,full fuel curve | conventional,9,59.0961,57.8554,4125.0419,0.0
+2025-03-06,full fuel curve | conventional,10,58.9922,57.4879,4287.6041,0.0
+2025-03-06,full fuel curve | conventional,11,58.9703,57.4602,4271.9716,0.0
+2025-03-06,full fuel curve | conventional,12,58.932,57.4344,4240.075,0.0
+2025-03-06,full fuel curve | conventional,13,58.9199,57.4436,4204.9413,0.0
+2025-03-06,full fuel curve | conventional,14,58.9254,57.5145,4152.833,0.0
+2025-03-06,full fuel curve | conventional,15,58.9762,57.5934,4139.648,0.0
+2025-03-06,full fuel curve | conventional,16,58.9782,57.601,4141.4639,0.0
+2025-03-06,full fuel curve | conventional,17,59.0298,57.663,4152.2014,0.0
+2025-03-06,full fuel curve | conventional,18,59.0838,58.092,3873.106,0.0
+2025-03-06,full fuel curve | conventional,19,59.1824,58.5733,3556.6664,0.0
+2025-03-06,full fuel curve | conventional,20,59.2052,58.6163,3549.5607,0.0
+2025-03-06,full fuel curve | conventional,21,59.1919,58.5932,3551.9292,0.0
+2025-03-06,full fuel curve | conventional,22,59.1654,58.5463,3552.2451,0.0
+2025-03-06,full fuel curve | conventional,23,59.1057,58.4395,3557.298,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=0",0,59.2891,59.1706,2964.0526,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=0",1,59.2856,59.03,3150.6162,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=0",2,59.283,58.9458,3243.4637,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=0",3,59.2829,58.925,3266.7546,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=0",4,59.2835,58.954,3236.2002,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=0",5,59.2881,58.9483,3255.6223,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=0",6,59.2977,58.9524,3284.7556,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=0",7,59.3122,59.0008,3269.9127,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=0",8,59.315,58.7211,3597.8004,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=0",9,59.312,57.9991,4125.0419,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=0",10,59.4126,59.0079,4287.6041,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=0",11,59.3034,57.6658,4271.9716,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=0",12,59.4115,59.0222,4227.0909,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=0",13,59.2981,57.768,4165.7452,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=0",14,59.2977,57.7846,4152.833,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=0",15,59.398,58.8477,4139.648,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=0",16,59.4107,59.0567,4141.4639,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=0",17,59.3009,57.8276,4152.2014,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=0",18,59.3037,58.3019,3873.106,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=0",19,59.3076,58.7312,3556.6664,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=0",20,59.3132,58.7527,3549.5607,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=0",21,59.3092,58.7416,3551.9292,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=0",22,59.3053,58.7233,3552.2451,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=0",23,59.2961,58.6801,3557.298,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=0",0,59.3377,59.2357,2964.0526,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=0",1,59.3703,59.1752,3150.3728,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=0",2,59.3848,59.1431,3243.4637,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=0",3,59.3872,59.1362,3266.7546,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=0",4,59.3834,59.1468,3234.7841,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=0",5,59.388,59.1478,3255.6223,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=0",6,59.4005,59.1551,3284.7556,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=0",7,59.4052,59.1821,3265.3094,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=0",8,59.4523,59.0902,3597.8004,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=0",9,59.5031,58.9168,4102.9822,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=0",10,59.4925,58.9385,3998.8647,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=0",11,59.4868,58.9505,3945.6365,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=0",12,59.4821,58.9575,3909.5197,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=0",13,59.4755,58.9672,3862.8692,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=0",14,59.4743,58.9689,3855.714,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=0",15,59.4741,58.9692,3854.5359,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=0",16,59.4763,58.9673,3866.5999,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=0",17,59.4825,58.9568,3912.3783,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=0",18,59.4758,58.9854,3850.3548,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=0",19,59.4444,59.0895,3555.0714,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=0",20,59.4463,59.0984,3549.5607,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=0",21,59.4445,59.0929,3551.9292,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=0",22,59.4424,59.0848,3552.2451,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=0",23,59.4397,59.0682,3557.298,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=4",0,59.4124,59.2984,2964.0526,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=4",1,59.3947,59.154,3150.6162,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=4",2,59.3846,59.0628,3243.4637,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=4",3,59.3834,59.0406,3266.7546,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=4",4,59.3866,59.0739,3236.2002,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=4",5,59.3992,59.0798,3255.6223,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=4",6,59.4268,59.1055,3284.7556,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=4",7,59.4612,59.1843,3269.9127,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=4",8,59.4462,58.8152,3597.8004,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=4",9,59.4028,58.0072,4125.0419,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=4",10,59.3806,57.6869,4287.6041,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=4",11,59.3583,57.6718,4271.9716,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=4",12,59.3456,57.6902,4240.075,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=4",13,59.3418,57.7093,4204.9413,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=4",14,59.3557,57.7912,4152.833,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=4",15,59.3621,57.8129,4139.648,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=4",16,59.3655,57.8228,4141.4639,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=4",17,59.3864,57.8384,4152.2014,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=4",18,59.4086,58.3107,3873.106,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=4",19,59.445,58.8296,3556.6664,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=4",20,59.4536,58.8598,3549.5607,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=4",21,59.4497,58.8451,3551.9292,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=4",22,59.4393,58.8162,3552.2451,0.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=4",23,59.4196,58.7518,3557.298,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=4",0,59.4277,59.3285,2964.0526,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=4",1,59.4239,59.2333,3150.6162,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=4",2,59.42,59.1785,3243.4637,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=4",3,59.4221,59.1684,3266.7546,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=4",4,59.4224,59.1863,3236.2002,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=4",5,59.4348,59.1969,3255.6223,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=4",6,59.4611,59.2269,3284.7556,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=4",7,59.4903,59.2885,3269.9127,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=4",8,59.4884,59.1398,3597.8004,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=4",9,59.495,58.8884,4125.0419,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=4",10,59.5045,58.8066,4284.5964,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=4",11,59.5022,58.8066,4264.4013,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=4",12,59.5026,58.8775,4238.8,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=4",13,59.5005,58.9207,4203.8761,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=4",14,59.4914,58.8329,4152.833,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=4",15,59.4931,58.9038,4139.648,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=4",16,59.493,58.9095,4141.4639,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=4",17,59.4938,58.9037,4152.2014,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=4",18,59.4839,58.9851,3873.106,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=4",19,59.4863,59.1486,3556.6664,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=4",20,59.4938,59.1682,3549.5607,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=4",21,59.4901,59.1574,3551.9292,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=4",22,59.4796,59.1378,3552.2451,0.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=4",23,59.4682,59.1076,3557.298,0.0
+2025-03-06,all unit costs | conventional,0,59.2186,59.0906,2964.0526,0.0
+2025-03-06,all unit costs | conventional,1,59.2128,58.9417,3150.6162,0.0
+2025-03-06,all unit costs | conventional,2,59.2098,58.8548,3243.4637,0.0
+2025-03-06,all unit costs | conventional,3,59.2096,58.8323,3266.7546,0.0
+2025-03-06,all unit costs | conventional,4,59.2106,58.8622,3236.2002,0.0
+2025-03-06,all unit costs | conventional,5,59.2161,58.8587,3255.6223,0.0
+2025-03-06,all unit costs | conventional,6,59.2287,58.8635,3284.7556,0.0
+2025-03-06,all unit costs | conventional,7,59.2776,58.9572,3269.9127,0.0
+2025-03-06,all unit costs | conventional,8,59.2508,58.6414,3597.8004,0.0
+2025-03-06,all unit costs | conventional,9,59.1532,57.9184,4125.0419,0.0
+2025-03-06,all unit costs | conventional,10,59.1447,57.6453,4287.6041,0.0
+2025-03-06,all unit costs | conventional,11,59.143,57.6358,4271.9716,0.0
+2025-03-06,all unit costs | conventional,12,59.1395,57.654,4240.075,0.0
+2025-03-06,all unit costs | conventional,13,59.1353,57.6724,4204.9413,0.0
+2025-03-06,all unit costs | conventional,14,59.1347,57.7435,4152.833,0.0
+2025-03-06,all unit costs | conventional,15,59.1347,57.7618,4139.648,0.0
+2025-03-06,all unit costs | conventional,16,59.1361,57.7696,4141.4639,0.0
+2025-03-06,all unit costs | conventional,17,59.1397,57.7791,4152.2014,0.0
+2025-03-06,all unit costs | conventional,18,59.1438,58.1617,3873.106,0.0
+2025-03-06,all unit costs | conventional,19,59.2171,58.6153,3556.6664,0.0
+2025-03-06,all unit costs | conventional,20,59.2208,58.6354,3549.5607,0.0
+2025-03-06,all unit costs | conventional,21,59.2186,58.6254,3551.9292,0.0
+2025-03-06,all unit costs | conventional,22,59.2133,58.6061,3552.2451,0.0
+2025-03-06,all unit costs | conventional,23,59.2029,58.5631,3557.298,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=0",0,59.2904,59.1701,2964.0526,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=0",1,59.2855,59.0299,3150.6162,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=0",2,59.283,58.9457,3243.4637,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=0",3,59.2828,58.9249,3266.7546,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=0",4,59.2837,58.9542,3236.2002,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=0",5,59.2882,58.9484,3255.6223,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=0",6,59.2972,58.952,3284.7556,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=0",7,59.3113,59.0,3269.9127,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=0",8,59.3147,58.7203,3597.8004,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=0",9,59.3121,57.9991,4125.0419,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=0",10,59.3062,57.6781,4287.6041,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=0",11,59.3033,57.6658,4271.9716,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=0",12,59.3006,57.7004,4230.5989,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=0",13,59.2977,57.7623,4169.2532,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=0",14,59.2976,57.7845,4152.833,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=0",15,59.2976,57.8055,4139.648,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=0",16,59.2986,57.8151,4141.4639,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=0",17,59.301,57.8276,4152.2014,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=0",18,59.3039,58.3019,3873.106,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=0",19,59.3074,58.7311,3556.6664,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=0",20,59.3104,58.7509,3549.5607,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=0",21,59.3086,58.7412,3551.9292,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=0",22,59.3043,58.7225,3552.2451,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=0",23,59.2961,58.6801,3557.298,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",0,59.401,59.3073,2964.0526,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",1,59.4113,59.2295,3150.6162,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",2,59.4158,59.1855,3243.4637,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",3,59.4172,59.1754,3266.7546,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",4,59.4158,59.1899,3236.2002,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",5,59.4195,59.1883,3255.6223,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",6,59.4255,59.1899,3284.7556,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",7,59.4326,59.2166,3269.9127,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",8,59.454,59.0932,3597.8004,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",9,59.4629,59.0507,3707.4467,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",10,59.4603,59.0385,3707.4467,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",11,59.4591,59.0326,3707.4467,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",12,59.4581,59.0276,3707.4467,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",13,59.4568,59.0214,3707.4467,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",14,59.4567,59.0206,3707.4467,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",15,59.4567,59.0205,3707.4467,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",16,59.4571,59.0227,3707.4467,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",17,59.4581,59.0278,3707.4467,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",18,59.4593,59.0337,3707.4467,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",19,59.4436,59.091,3550.2858,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",20,59.445,59.0968,3549.5607,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",21,59.4441,59.0933,3550.2858,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",22,59.442,59.0853,3550.2858,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",23,59.4381,59.07,3550.2858,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=4",0,59.4175,59.3046,2964.0526,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=4",1,59.428,59.1983,3150.6162,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=4",2,59.4329,59.1273,3243.4637,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=4",3,59.4341,59.1079,3266.7546,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=4",4,59.4326,59.1347,3236.2002,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=4",5,59.4363,59.1292,3255.6223,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=4",6,59.4447,59.1304,3284.7556,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=4",7,59.463,59.188,3269.9127,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=4",8,59.4568,58.8165,3597.8004,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=4",9,59.4207,58.0105,4125.0419,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=4",10,59.4161,57.6959,4287.6041,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=4",11,59.4108,57.683,4271.9716,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=4",12,59.409,57.7034,4240.075,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=4",13,59.4074,57.7234,4204.9413,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=4",14,59.4085,57.8031,4152.833,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=4",15,59.4097,57.8239,4139.648,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=4",16,59.4126,57.8338,4141.4639,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=4",17,59.4184,57.847,4152.2014,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=4",18,59.4244,58.3139,3873.106,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=4",19,59.4559,58.8312,3556.6664,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=4",20,59.4586,58.8605,3549.5607,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=4",21,59.4578,58.8462,3551.9292,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=4",22,59.4552,58.8186,3552.2451,0.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=4",23,59.4508,58.7573,3557.298,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=4",0,59.4371,59.3398,2964.0526,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=4",1,59.4596,59.282,3150.6162,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=4",2,59.469,59.2507,3243.4637,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=4",3,59.4712,59.243,3266.7546,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=4",4,59.4683,59.2539,3236.2002,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=4",5,59.4719,59.2531,3255.6223,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=4",6,59.4848,59.2641,3284.7556,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=4",7,59.4948,59.2951,3269.9127,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=4",8,59.5043,59.1672,3597.8004,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=4",9,59.5059,58.9108,4125.0419,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=4",10,59.5081,58.8119,4287.6041,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=4",11,59.5027,58.8095,4259.4863,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=4",12,59.5026,58.8135,4240.075,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=4",13,59.5015,58.8234,4204.9413,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=4",14,59.5016,58.852,4152.833,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=4",15,59.5012,58.8598,4139.648,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=4",16,59.503,58.8657,4141.4639,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=4",17,59.5066,58.875,4152.2014,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=4",18,59.5063,59.0266,3873.106,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=4",19,59.5026,59.1771,3556.6664,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=4",20,59.5031,59.1862,3549.5607,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=4",21,59.5027,59.1827,3551.9292,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=4",22,59.5012,59.1759,3552.2451,0.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=4",23,59.4988,59.1621,3557.298,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",0,59.4046,59.3044,2964.0526,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",1,59.4012,59.1777,3150.6162,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",2,59.3994,59.0971,3243.4637,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",3,59.3993,59.0757,3266.7546,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",4,59.3999,59.1053,3236.2002,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",5,59.4031,59.0988,3255.6223,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",6,59.4106,59.0977,3284.7556,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",7,59.4207,59.1417,3269.9127,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",8,59.4231,58.8136,3597.8004,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",9,59.4212,58.0105,4125.0419,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",10,59.417,58.0352,4066.6048,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",11,59.4149,58.0997,4005.8118,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",12,59.4132,58.1558,3954.5719,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",13,59.4112,58.2247,3893.2262,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",14,59.4109,58.2334,3885.6468,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",15,59.4109,58.2346,3884.6204,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",16,59.4116,58.2103,3905.9375,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",17,59.4133,58.1529,3957.1773,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",18,59.4153,58.3118,3873.106,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",19,59.4179,58.8274,3556.6664,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",20,59.42,58.857,3549.5607,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",21,59.4187,58.8424,3551.9292,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",22,59.4157,58.8142,3552.2451,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",23,59.4098,58.7511,3557.298,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",0,59.4048,59.3185,2964.0526,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",1,59.4473,59.323,3150.6162,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",2,59.4593,59.3202,3243.4637,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",3,59.4617,59.3182,3266.7546,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",4,59.4586,59.3209,3236.2002,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",5,59.4613,59.3199,3255.6223,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",6,59.4657,59.3202,3284.7556,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",7,59.4662,59.322,3269.9127,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",8,59.4864,59.3059,3597.8004,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",9,59.4927,59.3236,3801.6907,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",10,59.493,59.3279,3801.7352,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",11,59.4924,59.3315,3822.0398,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",12,59.4919,59.3318,3816.5287,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",13,59.4913,59.3321,3809.9306,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",14,59.4912,59.3321,3809.1153,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",15,59.4912,59.3321,3809.005,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",16,59.4914,59.332,3811.2977,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",17,59.4919,59.3317,3816.8089,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",18,59.4925,59.3313,3821.7042,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",19,59.4851,59.3052,3556.6664,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",20,59.485,59.305,3549.5607,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",21,59.4849,59.3051,3551.9292,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",22,59.4844,59.3054,3552.2451,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",23,59.4837,59.3056,3557.298,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",0,59.3943,59.3221,2964.0526,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",1,59.4243,59.3155,3150.6162,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",2,59.4342,59.3161,3243.4637,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",3,59.4359,59.3144,3266.7546,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",4,59.4336,59.315,3236.2002,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",5,59.4359,59.3156,3255.6223,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",6,59.4462,59.3168,3284.7556,75.1802
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",7,59.4511,59.3167,3269.9127,139.8866
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",8,59.4944,59.3228,3597.8004,428.6471
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",9,59.5048,59.3095,3894.6817,450.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",10,59.5035,59.3141,3893.1801,450.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",11,59.5029,59.3183,3906.1716,450.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",12,59.5024,59.3193,3909.5197,450.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",13,59.5017,59.3196,3902.9216,450.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",14,59.5016,59.3197,3902.1064,450.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",15,59.5016,59.3197,3901.996,450.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",16,59.5018,59.3196,3904.2887,450.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",17,59.5024,59.3193,3909.7999,450.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",18,59.5026,59.3106,3873.106,447.6352
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",19,59.4847,59.3209,3556.6664,345.446
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",20,59.4856,59.3218,3549.5607,356.2125
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",21,59.4839,59.3209,3551.9292,336.7609
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",22,59.4816,59.3198,3552.2451,316.1417
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",23,59.4629,59.3076,3557.298,135.4298
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",0,59.3922,59.321,2964.0526,197.2928
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",1,59.4204,59.324,3150.6162,189.6137
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",2,59.438,59.3251,3243.4637,305.2787
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",3,59.4392,59.3246,3266.7546,305.4386
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",4,59.4348,59.3253,3236.2002,295.1193
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",5,59.4376,59.3246,3255.6223,307.9606
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",6,59.4436,59.3269,3284.7556,342.2583
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",7,59.4606,59.3281,3269.9127,614.3872
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",8,59.4969,59.3294,3597.8004,754.166
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",9,59.5563,59.324,4125.0419,1140.3466
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",10,59.5804,59.332,4287.6041,1346.0344
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",11,59.5776,59.3323,4271.9716,1329.0497
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",12,59.5704,59.3331,4230.5989,1278.1914
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",13,59.5596,59.3305,4169.2532,1196.3059
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",14,59.5566,59.3308,4152.833,1170.1585
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",15,59.5544,59.331,4139.648,1152.4576
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",16,59.5546,59.3309,4141.4639,1152.9061
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",17,59.5563,59.3307,4152.2014,1161.8232
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",18,59.5149,59.3137,3873.106,831.0459
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",19,59.4847,59.3277,3556.6664,637.5334
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",20,59.4835,59.328,3549.5607,623.2907
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",21,59.484,59.3279,3551.9292,630.5644
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",22,59.4823,59.3267,3552.2451,617.2236
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",23,59.4816,59.3253,3557.298,620.4871
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",0,59.4175,59.3046,2964.0526,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",1,59.428,59.1983,3150.6162,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",2,59.4329,59.1273,3243.4637,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",3,59.4341,59.1079,3266.7546,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",4,59.4326,59.1347,3236.2002,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",5,59.4363,59.1292,3255.6223,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",6,59.4447,59.1304,3284.7556,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",7,59.463,59.188,3269.9127,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",8,59.4568,58.8165,3597.8004,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",9,59.4207,58.0105,4125.0419,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",10,59.4161,57.6959,4287.6041,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",11,59.4108,57.683,4271.9716,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",12,59.409,57.7034,4240.075,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",13,59.4074,57.7234,4204.9413,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",14,59.4085,57.8031,4152.833,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",15,59.4097,57.8239,4139.648,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",16,59.4126,57.8338,4141.4639,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",17,59.4184,57.847,4152.2014,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",18,59.4244,58.3139,3873.106,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",19,59.4559,58.8312,3556.6664,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",20,59.4586,58.8605,3549.5607,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",21,59.4578,58.8462,3551.9292,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",22,59.4552,58.8186,3552.2451,0.0
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",23,59.4508,58.7573,3557.298,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",0,59.4482,59.344,2964.0526,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",1,59.4826,59.319,3150.6162,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",2,59.5001,59.3165,3243.4637,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",3,59.5046,59.3153,3266.7546,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",4,59.4999,59.3169,3236.2002,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",5,59.5031,59.3163,3255.6223,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",6,59.5075,59.3158,3284.7556,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",7,59.5062,59.3157,3269.9127,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",8,59.5342,59.2955,3597.8004,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",9,59.5447,59.3115,4030.3198,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",10,59.5449,59.319,4032.0038,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",11,59.5413,59.3288,4012.9864,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",12,59.5417,59.329,4011.1663,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",13,59.5415,59.3293,4006.1458,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",14,59.5411,59.3282,4009.7063,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",15,59.542,59.3281,4013.7335,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",16,59.5433,59.3279,4027.159,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",17,59.5465,59.3272,4058.4779,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",18,59.5488,59.3161,3873.106,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",19,59.5386,59.3025,3556.6664,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",20,59.539,59.3046,3549.5607,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",21,59.5391,59.3042,3551.9292,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",22,59.5385,59.3035,3552.2451,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",23,59.538,59.3019,3557.298,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",0,59.4302,59.3205,2964.0526,3.947
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",1,59.4737,59.3127,3150.6162,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",2,59.489,59.3072,3243.4637,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",3,59.4922,59.3066,3266.7546,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",4,59.4878,59.3079,3236.2002,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",5,59.4909,59.3073,3255.6223,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",6,59.5103,59.316,3284.7556,128.9967
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",7,59.5182,59.3209,3269.9127,211.5209
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",8,59.5591,59.3172,3597.8004,450.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",9,59.5701,59.3157,4125.0419,450.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",10,59.5684,59.3267,4270.5622,450.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",11,59.5668,59.3283,4237.2335,450.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",12,59.5672,59.3286,4235.4135,450.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",13,59.5641,59.3287,4204.9413,421.1295
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",14,59.5588,59.328,4152.833,361.3318
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",15,59.5575,59.3271,4139.648,342.5182
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",16,59.5585,59.323,4141.4639,337.593
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",17,59.5592,59.3172,4152.2014,321.207
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",18,59.5536,59.3154,3873.106,219.4332
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",19,59.5406,59.3053,3556.6664,146.4011
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",20,59.5626,59.32,3549.5607,414.6185
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",21,59.5465,59.3099,3551.9292,197.8821
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",22,59.5405,59.3053,3552.2451,145.2228
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",23,59.5356,59.2993,3557.298,96.4795
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",0,59.427,59.3199,2964.0526,29.7658
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",1,59.486,59.3197,3150.6162,169.0747
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",2,59.4818,59.3007,3243.4637,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",3,59.4849,59.2999,3266.7546,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",4,59.4806,59.3014,3236.2002,0.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",5,59.51,59.319,3255.6223,230.0651
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",6,59.5209,59.3216,3284.7556,294.6229
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",7,59.5194,59.3219,3269.9127,219.4017
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",8,59.5611,59.3216,3597.8004,575.7934
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",9,59.6072,59.3167,4125.0419,1229.9376
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",10,59.5968,59.3129,4287.6041,1092.4058
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",11,59.595,59.3122,4271.9716,1099.0819
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",12,59.5911,59.314,4240.075,1059.8409
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",13,59.579,59.3099,4204.9413,950.8109
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",14,59.5823,59.3139,4152.833,980.7712
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",15,59.5815,59.3125,4139.648,964.5211
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",16,59.5818,59.3132,4141.4639,957.262
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",17,59.59,59.3134,4152.2014,1005.6122
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",18,59.5817,59.3138,3873.106,942.1615
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",19,59.5596,59.3201,3556.6664,544.1244
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",20,59.5572,59.3204,3549.5607,526.5466
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",21,59.5578,59.3204,3551.9292,532.7337
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",22,59.5581,59.3205,3552.2451,542.9461
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",23,59.5596,59.3206,3557.298,565.7979
+2025-04-05,v1.1 costs | conventional,0,59.2778,58.9769,3242.2005,0.0
+2025-04-05,v1.1 costs | conventional,1,59.2043,58.7789,3353.3649,0.0
+2025-04-05,v1.1 costs | conventional,2,59.1801,58.7964,3286.4926,0.0
+2025-04-05,v1.1 costs | conventional,3,59.1618,58.8007,3250.5694,0.0
+2025-04-05,v1.1 costs | conventional,4,59.1505,58.7884,3244.727,0.0
+2025-04-05,v1.1 costs | conventional,5,59.1562,58.8312,3202.1718,0.0
+2025-04-05,v1.1 costs | conventional,6,59.1519,58.7884,3248.1219,0.0
+2025-04-05,v1.1 costs | conventional,7,59.1851,58.8662,3208.488,0.0
+2025-04-05,v1.1 costs | conventional,8,59.2059,58.8779,3233.7526,0.0
+2025-04-05,v1.1 costs | conventional,9,59.2195,58.8348,3311.5204,0.0
+2025-04-05,v1.1 costs | conventional,10,59.2269,58.7391,3441.0017,0.0
+2025-04-05,v1.1 costs | conventional,11,59.2329,58.6195,3586.905,0.0
+2025-04-05,v1.1 costs | conventional,12,59.2009,58.457,3710.8596,0.0
+2025-04-05,v1.1 costs | conventional,13,59.1788,58.3164,3820.9977,0.0
+2025-04-05,v1.1 costs | conventional,14,59.1776,58.3222,3810.9708,0.0
+2025-04-05,v1.1 costs | conventional,15,59.1762,58.3554,3774.0213,0.0
+2025-04-05,v1.1 costs | conventional,16,59.1927,58.4719,3681.6474,0.0
+2025-04-05,v1.1 costs | conventional,17,59.2059,58.5547,3613.275,0.0
+2025-04-05,v1.1 costs | conventional,18,59.2161,58.5987,3579.0887,0.0
+2025-04-05,v1.1 costs | conventional,19,59.228,58.6774,3512.1374,0.0
+2025-04-05,v1.1 costs | conventional,20,59.2356,58.7367,3460.4239,0.0
+2025-04-05,v1.1 costs | conventional,21,59.2365,58.7176,3483.241,0.0
+2025-04-05,v1.1 costs | conventional,22,59.2009,58.6336,3516.9535,0.0
+2025-04-05,v1.1 costs | conventional,23,59.161,58.5474,3538.1126,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=0",0,59.3099,59.0168,3242.2005,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=0",1,59.3006,58.9018,3353.3649,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=0",2,59.2947,58.943,3286.4926,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=0",3,59.2906,58.9633,3250.5694,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=0",4,59.2884,58.962,3244.727,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=0",5,59.2874,58.9961,3202.1718,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=0",6,59.2894,58.9616,3248.1219,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=0",7,59.2922,59.002,3208.488,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=0",8,59.2961,58.9917,3233.7526,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=0",9,59.3011,58.9393,3311.5204,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=0",10,59.3071,58.8433,3441.0017,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=0",11,59.312,58.7195,3586.905,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=0",12,59.3139,58.5926,3710.8596,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=0",13,59.3144,58.4655,3820.9977,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=0",14,59.3136,58.4724,3810.9708,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=0",15,59.3125,58.5115,3774.0213,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=0",16,59.3112,58.614,3681.6474,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=0",17,59.3107,58.6844,3613.275,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=0",18,59.3098,58.7162,3579.0887,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=0",19,59.3087,58.7811,3512.1374,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=0",20,59.3088,58.8309,3460.4239,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=0",21,59.3095,58.8124,3483.241,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=0",22,59.3068,58.7673,3516.9535,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=0",23,59.3015,58.7252,3538.1126,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=0",0,59.3991,59.185,3242.2005,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=0",1,59.413,59.1398,3353.3649,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=0",2,59.3987,59.1496,3286.2971,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=0",3,59.3921,59.1548,3250.5694,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=0",4,59.3891,59.1524,3244.727,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=0",5,59.3834,59.1673,3202.1718,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=0",6,59.3908,59.1533,3248.1219,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=0",7,59.3869,59.1712,3208.488,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=0",8,59.3922,59.1684,3233.7526,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=0",9,59.4048,59.1529,3311.1931,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=0",10,59.4284,59.124,3440.6282,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=0",11,59.4505,59.0883,3586.905,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=0",12,59.4641,59.0524,3710.8596,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=0",13,59.4758,59.0192,3820.9977,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=0",14,59.4767,59.0205,3810.9708,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=0",15,59.472,59.0301,3774.0213,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=0",16,59.4614,59.0572,3681.6474,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=0",17,59.4526,59.0766,3613.275,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=0",18,59.4479,59.0856,3579.0887,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=0",19,59.4389,59.1054,3511.3411,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=0",20,59.433,59.1212,3460.4239,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=0",21,59.4344,59.1177,3475.3128,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=0",22,59.44,59.101,3516.9535,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=0",23,59.4391,59.0845,3538.1126,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=4",0,59.4611,59.2032,3242.2005,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=4",1,59.4393,59.0671,3353.3649,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=4",2,59.4242,59.0967,3286.4926,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=4",3,59.4151,59.1102,3250.5694,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=4",4,59.4082,59.1044,3244.727,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=4",5,59.4074,59.1352,3202.1718,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=4",6,59.4093,59.1041,3248.1219,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=4",7,59.4196,59.1514,3208.488,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=4",8,59.4307,59.1517,3233.7526,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=4",9,59.4361,59.1019,3311.5204,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=4",10,59.4396,58.9953,3441.0017,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=4",11,59.4428,58.8134,3586.905,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=4",12,59.434,58.6384,3710.8596,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=4",13,59.4246,58.4823,3820.9977,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=4",14,59.4194,58.4893,3810.9708,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=4",15,59.4192,58.5354,3774.0213,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=4",16,59.4272,58.6653,3681.6474,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=4",17,59.4317,58.7607,3613.275,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=4",18,59.4449,58.8079,3579.0887,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=4",19,59.4452,58.905,3512.1374,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=4",20,59.4569,58.9845,3460.4239,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=4",21,59.4575,58.9542,3483.241,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=4",22,59.4492,58.8838,3516.9535,0.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=4",23,59.4357,58.8192,3538.1126,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=4",0,59.4922,59.2995,3242.2005,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=4",1,59.4746,59.219,3353.3649,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=4",2,59.4588,59.2216,3286.4926,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=4",3,59.449,59.2226,3250.5694,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=4",4,59.4397,59.2112,3244.727,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=4",5,59.4384,59.2292,3202.1718,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=4",6,59.4452,59.2163,3248.1219,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=4",7,59.4537,59.2503,3208.488,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=4",8,59.462,59.2524,3233.7526,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=4",9,59.4702,59.2321,3311.5204,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=4",10,59.479,59.1896,3441.0017,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=4",11,59.4866,59.1409,3586.905,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=4",12,59.4811,59.073,3710.8596,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=4",13,59.476,59.0108,3820.9977,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=4",14,59.4685,59.0028,3810.9708,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=4",15,59.4695,59.0205,3774.0213,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=4",16,59.474,59.0731,3681.6474,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=4",17,59.4757,59.1068,3613.275,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=4",18,59.4781,59.1275,3579.0887,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=4",19,59.4847,59.17,3512.1374,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=4",20,59.4932,59.2064,3460.4239,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=4",21,59.4966,59.2024,3483.241,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=4",22,59.4884,59.1716,3516.9535,0.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=4",23,59.4776,59.138,3538.1126,0.0
+2025-04-05,full fuel curve | conventional,0,59.2617,58.9559,3242.2005,0.0
+2025-04-05,full fuel curve | conventional,1,59.1908,58.7607,3353.3649,0.0
+2025-04-05,full fuel curve | conventional,2,59.1664,58.7804,3286.4926,0.0
+2025-04-05,full fuel curve | conventional,3,59.1481,58.7839,3250.5694,0.0
+2025-04-05,full fuel curve | conventional,4,59.13,58.7642,3244.727,0.0
+2025-04-05,full fuel curve | conventional,5,59.1417,58.8145,3202.1718,0.0
+2025-04-05,full fuel curve | conventional,6,59.1358,58.769,3248.1219,0.0
+2025-04-05,full fuel curve | conventional,7,59.169,58.8493,3208.488,0.0
+2025-04-05,full fuel curve | conventional,8,59.1918,58.8609,3233.7526,0.0
+2025-04-05,full fuel curve | conventional,9,59.2024,58.8141,3311.5204,0.0
+2025-04-05,full fuel curve | conventional,10,59.2128,58.7216,3441.0017,0.0
+2025-04-05,full fuel curve | conventional,11,59.2074,58.5865,3586.905,0.0
+2025-04-05,full fuel curve | conventional,12,59.1868,58.4385,3710.8596,0.0
+2025-04-05,full fuel curve | conventional,13,59.1637,58.297,3820.9977,0.0
+2025-04-05,full fuel curve | conventional,14,59.1587,58.2988,3810.9708,0.0
+2025-04-05,full fuel curve | conventional,15,59.1634,58.3391,3774.0213,0.0
+2025-04-05,full fuel curve | conventional,16,59.1786,58.4499,3681.6474,0.0
+2025-04-05,full fuel curve | conventional,17,59.1878,58.5304,3613.275,0.0
+2025-04-05,full fuel curve | conventional,18,59.19,58.5659,3579.0887,0.0
+2025-04-05,full fuel curve | conventional,19,59.2031,58.6449,3512.1374,0.0
+2025-04-05,full fuel curve | conventional,20,59.2196,58.717,3460.4239,0.0
+2025-04-05,full fuel curve | conventional,21,59.2191,58.6944,3483.241,0.0
+2025-04-05,full fuel curve | conventional,22,59.1863,58.6129,3516.9535,0.0
+2025-04-05,full fuel curve | conventional,23,59.1454,58.5252,3538.1126,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=0",0,59.3152,59.0231,3242.2005,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=0",1,59.3049,58.9063,3353.3649,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=0",2,59.295,58.9433,3286.4926,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=0",3,59.296,58.968,3250.5694,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=0",4,59.2882,58.9617,3244.727,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=0",5,59.2883,58.9969,3202.1718,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=0",6,59.2898,58.962,3248.1219,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=0",7,59.2942,59.0042,3208.488,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=0",8,59.2977,58.9933,3233.7526,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=0",9,59.3013,58.9395,3311.5204,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=0",10,59.3073,58.8434,3441.0017,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=0",11,59.3145,58.7235,3586.905,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=0",12,59.3143,58.5928,3710.8596,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=0",13,59.3153,58.4659,3820.9977,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=0",14,59.3145,58.4729,3810.9708,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=0",15,59.3134,58.512,3774.0213,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=0",16,59.3122,58.6147,3681.6474,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=0",17,59.311,58.6847,3613.275,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=0",18,59.3114,58.7176,3579.0887,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=0",19,59.3129,58.7853,3512.1374,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=0",20,59.3091,58.8311,3460.4239,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=0",21,59.3098,58.8126,3483.241,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=0",22,59.3072,58.7676,3516.9535,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=0",23,59.3024,58.7253,3538.1126,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=0",0,59.3999,59.1859,3242.2005,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=0",1,59.4133,59.1401,3353.3649,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=0",2,59.4016,59.1517,3286.4926,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=0",3,59.3915,59.1578,3250.5694,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=0",4,59.3884,59.1534,3241.4504,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=0",5,59.3809,59.165,3200.9926,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=0",6,59.3903,59.1551,3248.1219,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=0",7,59.3874,59.1724,3208.488,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=0",8,59.3918,59.1685,3232.6916,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=0",9,59.4055,59.1536,3311.5204,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=0",10,59.4284,59.1239,3440.8938,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=0",11,59.4507,59.0884,3586.905,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=0",12,59.4641,59.0524,3710.8596,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=0",13,59.4771,59.0209,3820.9977,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=0",14,59.4765,59.0203,3810.9708,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=0",15,59.472,59.0301,3774.0213,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=0",16,59.4613,59.0572,3681.6474,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=0",17,59.4529,59.077,3613.275,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=0",18,59.448,59.0857,3579.0887,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=0",19,59.4389,59.1054,3511.4335,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=0",20,59.4329,59.1211,3460.4239,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=0",21,59.435,59.1167,3478.6238,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=0",22,59.4389,59.0996,3516.9535,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=0",23,59.4391,59.0845,3538.1126,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=4",0,59.456,59.1941,3242.2005,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=4",1,59.4335,59.06,3353.3649,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=4",2,59.4192,59.0899,3286.4926,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=4",3,59.4082,59.1029,3250.5694,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=4",4,59.4026,59.0954,3244.727,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=4",5,59.4023,59.1286,3202.1718,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=4",6,59.4066,59.0989,3248.1219,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=4",7,59.415,59.1449,3208.488,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=4",8,59.425,59.1436,3233.7526,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=4",9,59.4304,59.0944,3311.5204,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=4",10,59.4352,58.9893,3441.0017,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=4",11,59.438,58.8128,3586.905,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=4",12,59.4305,58.6379,3710.8596,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=4",13,59.4212,58.4816,3820.9977,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=4",14,59.412,58.4885,3810.9708,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=4",15,59.4141,58.5348,3774.0213,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=4",16,59.4229,58.6647,3681.6474,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=4",17,59.4273,58.7602,3613.275,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=4",18,59.4315,58.8063,3579.0887,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=4",19,59.4404,58.9045,3512.1374,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=4",20,59.4516,58.984,3460.4239,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=4",21,59.4555,58.9539,3483.241,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=4",22,59.4456,58.8834,3516.9535,0.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=4",23,59.4314,58.8186,3538.1126,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=4",0,59.4863,59.2907,3242.2005,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=4",1,59.4701,59.212,3353.3649,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=4",2,59.4544,59.2132,3286.4926,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=4",3,59.443,59.215,3250.5694,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=4",4,59.437,59.2052,3244.727,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=4",5,59.4345,59.2244,3202.1718,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=4",6,59.4394,59.2085,3248.1219,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=4",7,59.4457,59.2389,3208.488,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=4",8,59.4574,59.2456,3233.7526,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=4",9,59.4647,59.2239,3311.5204,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=4",10,59.4728,59.181,3441.0017,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=4",11,59.4809,59.1293,3586.905,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=4",12,59.4768,59.066,3710.8596,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=4",13,59.4717,59.0027,3820.9977,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=4",14,59.467,58.9976,3810.9708,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=4",15,59.465,59.0113,3774.0213,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=4",16,59.4697,59.0642,3681.6474,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=4",17,59.4718,59.0988,3613.275,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=4",18,59.4756,59.1223,3579.0887,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=4",19,59.4814,59.1625,3512.1374,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=4",20,59.489,59.2,3460.4239,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=4",21,59.492,59.1934,3483.241,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=4",22,59.4853,59.1642,3516.9535,0.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=4",23,59.4741,59.1307,3538.1126,0.0
+2025-04-05,all unit costs | conventional,0,59.2708,58.9686,3242.2005,0.0
+2025-04-05,all unit costs | conventional,1,59.2618,58.8528,3353.3649,0.0
+2025-04-05,all unit costs | conventional,2,59.2547,58.8928,3286.4926,0.0
+2025-04-05,all unit costs | conventional,3,59.2506,58.9132,3250.5694,0.0
+2025-04-05,all unit costs | conventional,4,59.2475,58.9109,3244.727,0.0
+2025-04-05,all unit costs | conventional,5,59.2471,58.9459,3202.1718,0.0
+2025-04-05,all unit costs | conventional,6,59.2487,58.9106,3248.1219,0.0
+2025-04-05,all unit costs | conventional,7,59.2524,58.9525,3208.488,0.0
+2025-04-05,all unit costs | conventional,8,59.2568,58.9428,3233.7526,0.0
+2025-04-05,all unit costs | conventional,9,59.2623,58.8905,3311.5204,0.0
+2025-04-05,all unit costs | conventional,10,59.2689,58.7953,3441.0017,0.0
+2025-04-05,all unit costs | conventional,11,59.2743,58.6739,3586.905,0.0
+2025-04-05,all unit costs | conventional,12,59.2758,58.5509,3710.8596,0.0
+2025-04-05,all unit costs | conventional,13,59.2768,58.4312,3820.9977,0.0
+2025-04-05,all unit costs | conventional,14,59.2759,58.4377,3810.9708,0.0
+2025-04-05,all unit costs | conventional,15,59.2747,58.4744,3774.0213,0.0
+2025-04-05,all unit costs | conventional,16,59.2735,58.5709,3681.6474,0.0
+2025-04-05,all unit costs | conventional,17,59.2723,58.6383,3613.275,0.0
+2025-04-05,all unit costs | conventional,18,59.2713,58.6699,3579.0887,0.0
+2025-04-05,all unit costs | conventional,19,59.2707,58.734,3512.1374,0.0
+2025-04-05,all unit costs | conventional,20,59.2708,58.7832,3460.4239,0.0
+2025-04-05,all unit costs | conventional,21,59.2716,58.764,3483.241,0.0
+2025-04-05,all unit costs | conventional,22,59.2681,58.7195,3516.9535,0.0
+2025-04-05,all unit costs | conventional,23,59.2627,58.6772,3538.1126,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=0",0,59.3092,59.0161,3242.2005,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=0",1,59.301,58.9021,3353.3649,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=0",2,59.2946,58.9428,3286.4926,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=0",3,59.2909,58.9635,3250.5694,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=0",4,59.2881,58.9616,3244.727,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=0",5,59.2877,58.9963,3202.1718,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=0",6,59.2891,58.9612,3248.1219,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=0",7,59.2925,59.0023,3208.488,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=0",8,59.2965,58.9921,3233.7526,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=0",9,59.3014,58.9397,3311.5204,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=0",10,59.3074,58.8436,3441.0017,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=0",11,59.3124,58.7198,3586.905,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=0",12,59.3137,58.5923,3710.8596,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=0",13,59.3147,58.4655,3820.9977,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=0",14,59.3138,58.4725,3810.9708,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=0",15,59.3127,58.5115,3774.0213,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=0",16,59.3116,58.6142,3681.6474,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=0",17,59.3105,58.6842,3613.275,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=0",18,59.3097,58.716,3579.0887,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=0",19,59.3091,58.7814,3512.1374,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=0",20,59.3092,58.8312,3460.4239,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=0",21,59.3099,58.8118,3483.241,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=0",22,59.3067,58.7671,3516.9535,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=0",23,59.3018,58.7254,3538.1126,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",0,59.4311,59.2255,3242.2005,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",1,59.4324,59.1677,3353.3649,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",2,59.4254,59.1865,3286.4926,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",3,59.4213,59.1967,3250.5694,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",4,59.4195,59.1955,3244.727,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",5,59.4166,59.2133,3202.1718,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",6,59.4202,59.1954,3248.1219,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",7,59.4197,59.2168,3208.488,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",8,59.4235,59.212,3233.7526,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",9,59.4305,59.1863,3311.5204,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",10,59.44,59.14,3441.0017,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",11,59.4501,59.0896,3586.905,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",12,59.4638,59.0527,3709.5372,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",13,59.4642,59.0546,3709.5372,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",14,59.4638,59.0528,3709.5372,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",15,59.4634,59.0506,3709.5372,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",16,59.4615,59.0574,3681.6474,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",17,59.4532,59.0792,3613.275,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",18,59.45,59.0882,3579.0887,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",19,59.444,59.112,3512.1374,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",20,59.4418,59.135,3460.4239,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",21,59.4431,59.1257,3483.241,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",22,59.443,59.1054,3516.9535,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",23,59.4415,59.0865,3538.1126,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=4",0,59.4593,59.1996,3242.2005,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=4",1,59.4618,59.094,3353.3649,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=4",2,59.4527,59.137,3286.4926,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=4",3,59.4492,59.1568,3250.5694,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=4",4,59.448,59.1554,3244.727,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=4",5,59.4447,59.1863,3202.1718,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=4",6,59.449,59.1549,3248.1219,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=4",7,59.4481,59.1908,3208.488,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=4",8,59.4514,59.1802,3233.7526,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=4",9,59.4541,59.1264,3311.5204,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=4",10,59.4584,59.0044,3441.0017,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=4",11,59.4631,58.8162,3586.905,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=4",12,59.464,58.6436,3710.8596,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=4",13,59.4628,58.4897,3820.9977,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=4",14,59.4597,58.4963,3810.9708,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=4",15,59.4593,58.5421,3774.0213,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=4",16,59.4603,58.6703,3681.6474,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=4",17,59.4596,58.7646,3613.275,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=4",18,59.4622,58.8104,3579.0887,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=4",19,59.4662,58.9076,3512.1374,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=4",20,59.4709,58.9862,3460.4239,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=4",21,59.4735,58.9564,3483.241,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=4",22,59.4726,58.8878,3516.9535,0.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=4",23,59.4717,58.8259,3538.1126,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=4",0,59.4883,59.2963,3242.2005,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=4",1,59.4949,59.2539,3353.3649,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=4",2,59.4879,59.2659,3286.4926,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=4",3,59.4815,59.2728,3250.5694,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=4",4,59.4794,59.2714,3244.727,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=4",5,59.4766,59.2842,3202.1718,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=4",6,59.4804,59.2715,3248.1219,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=4",7,59.4784,59.2876,3208.488,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=4",8,59.481,59.2838,3233.7526,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=4",9,59.4862,59.2602,3311.5204,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=4",10,59.4941,59.2183,3441.0017,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=4",11,59.5042,59.1706,3586.905,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=4",12,59.5081,59.1219,3710.8596,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=4",13,59.5106,59.0741,3820.9977,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=4",14,59.5058,59.0693,3810.9708,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=4",15,59.5049,59.0837,3774.0213,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=4",16,59.5024,59.1244,3681.6474,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=4",17,59.5011,59.1524,3613.275,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=4",18,59.5037,59.1705,3579.0887,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=4",19,59.5032,59.2023,3512.1374,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=4",20,59.5068,59.2305,3460.4239,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=4",21,59.5097,59.226,3483.241,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=4",22,59.5124,59.2115,3516.9535,0.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=4",23,59.512,59.1973,3538.1126,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",0,59.4189,59.1569,3242.2005,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",1,59.4131,59.0455,3353.3649,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",2,59.4085,59.0899,3286.4926,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",3,59.4059,59.1123,3250.5694,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",4,59.4039,59.1104,3244.727,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",5,59.4036,59.1448,3202.1718,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",6,59.4047,59.1097,3248.1219,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",7,59.407,59.1491,3208.488,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",8,59.4099,59.1376,3233.7526,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",9,59.4134,59.0844,3311.5204,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",10,59.4176,58.9794,3441.0017,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",11,59.4211,58.8118,3586.905,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",12,59.4221,58.6373,3710.8596,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",13,59.4228,58.4821,3820.9977,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",14,59.4222,58.4898,3810.9708,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",15,59.4214,58.5359,3774.0213,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",16,59.4206,58.6648,3681.6474,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",17,59.4198,58.7599,3613.275,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",18,59.4192,58.8056,3579.0887,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",19,59.4188,58.9029,3512.1374,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",20,59.4189,58.9648,3460.4239,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",21,59.4194,58.9423,3483.241,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",22,59.4171,58.8813,3516.9535,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",23,59.4136,58.8172,3538.1126,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",0,59.4477,59.3155,3242.2005,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",1,59.4563,59.311,3353.3649,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",2,59.4489,59.3087,3286.4926,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",3,59.4453,59.3123,3250.5694,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",4,59.4443,59.3109,3244.727,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",5,59.4401,59.3143,3202.1718,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",6,59.4448,59.3123,3248.1219,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",7,59.4415,59.3145,3208.488,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",8,59.4447,59.3139,3233.7526,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",9,59.4522,59.3094,3311.5204,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",10,59.4632,59.3113,3441.0017,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",11,59.4691,59.3041,3586.905,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",12,59.4797,59.3216,3694.2658,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",13,59.4799,59.3214,3696.5331,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",14,59.4797,59.3215,3694.4611,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",15,59.4795,59.3217,3691.8711,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",16,59.4753,59.3209,3669.1687,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",17,59.4701,59.3127,3613.275,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",18,59.4684,59.3045,3579.0887,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",19,59.4665,59.3101,3512.1374,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",20,59.4644,59.3103,3460.4239,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",21,59.4655,59.3106,3483.241,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",22,59.4662,59.3095,3516.9535,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",23,59.466,59.3072,3538.1126,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",0,59.4515,59.3206,3242.2005,368.6897
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",1,59.4646,59.3264,3353.3649,410.6531
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",2,59.4528,59.3259,3286.4926,316.0187
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",3,59.441,59.321,3250.5694,197.7069
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",4,59.43,59.3149,3244.727,85.5955
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",5,59.4289,59.32,3202.1718,103.9372
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",6,59.4349,59.3178,3248.1219,132.743
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",7,59.4405,59.3239,3208.488,232.6196
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",8,59.4465,59.3239,3233.7526,279.7717
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",9,59.4583,59.3252,3311.5204,359.9817
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",10,59.4723,59.3271,3441.0017,450.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",11,59.4809,59.3213,3586.905,450.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",12,59.4845,59.3106,3710.8596,450.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",13,59.4855,59.304,3772.3043,450.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",14,59.4853,59.3041,3770.1843,450.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",15,59.485,59.3042,3767.5343,450.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",16,59.4835,59.3122,3681.6474,450.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",17,59.4815,59.3181,3613.275,450.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",18,59.4801,59.3217,3579.0887,450.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",19,59.4769,59.3239,3512.1374,450.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",20,59.4738,59.326,3460.4239,450.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",21,59.4753,59.3262,3483.241,450.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",22,59.4768,59.3232,3516.9535,450.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",23,59.4698,59.3164,3538.1126,357.4677
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",0,59.4567,59.3293,3242.2005,589.0509
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",1,59.4595,59.3292,3353.3649,485.4034
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",2,59.4495,59.3298,3286.4926,421.6111
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",3,59.4441,59.3287,3250.5694,387.6888
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",4,59.4433,59.329,3244.727,387.1284
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",5,59.4368,59.3285,3202.1718,337.6415
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",6,59.4438,59.3288,3248.1219,388.823
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",7,59.4376,59.3282,3208.488,334.0953
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",8,59.4413,59.3291,3233.7526,354.522
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",9,59.453,59.3288,3311.5204,434.732
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",10,59.4726,59.3305,3441.0017,573.2209
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",11,59.4946,59.3296,3586.905,733.5043
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",12,59.5135,59.3296,3710.8596,876.8696
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",13,59.5283,59.329,3820.9977,975.8626
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",14,59.5248,59.3282,3810.9708,938.564
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",15,59.522,59.3294,3774.0213,936.0878
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",16,59.5092,59.3308,3681.6474,847.8386
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",17,59.4988,59.3305,3613.275,769.5388
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",18,59.4936,59.33,3579.0887,731.2647
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",19,59.4834,59.3305,3512.1374,653.3746
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",20,59.4755,59.3297,3460.4239,591.8308
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",21,59.4789,59.3289,3483.241,617.1243
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",22,59.4843,59.3304,3516.9535,665.191
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",23,59.4858,59.3307,3538.1126,674.327
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",0,59.4592,59.1995,3242.2005,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",1,59.4617,59.0939,3353.3649,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",2,59.4526,59.1368,3286.4926,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",3,59.4491,59.1566,3250.5694,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",4,59.4479,59.1553,3244.727,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",5,59.4445,59.1861,3202.1718,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",6,59.4489,59.1548,3248.1219,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",7,59.448,59.1906,3208.488,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",8,59.4513,59.1801,3233.7526,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",9,59.454,59.1262,3311.5204,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",10,59.4583,59.0044,3441.0017,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",11,59.463,58.8162,3586.905,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",12,59.4639,58.6436,3710.8596,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",13,59.4627,58.4896,3820.9977,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",14,59.4596,58.4962,3810.9708,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",15,59.4592,58.5421,3774.0213,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",16,59.4602,58.6703,3681.6474,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",17,59.4595,58.7645,3613.275,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",18,59.4621,58.8104,3579.0887,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",19,59.4661,58.9076,3512.1374,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",20,59.4708,58.9861,3460.4239,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",21,59.4734,58.9563,3483.241,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",22,59.4725,58.8878,3516.9535,0.0
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",23,59.4716,58.8259,3538.1126,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",0,59.4961,59.3144,3242.2005,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",1,59.5101,59.3076,3353.3649,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",2,59.5013,59.3108,3286.4926,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",3,59.4953,59.3115,3250.5694,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",4,59.4938,59.3115,3244.727,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",5,59.4852,59.314,3202.1718,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",6,59.4946,59.3114,3248.1219,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",7,59.4871,59.3142,3208.488,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",8,59.4923,59.313,3233.7526,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",9,59.5013,59.3082,3311.5204,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",10,59.5131,59.2987,3441.0017,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",11,59.5257,59.3051,3586.905,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",12,59.5311,59.313,3710.8596,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",13,59.5322,59.3136,3820.9977,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",14,59.5272,59.3131,3810.9708,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",15,59.5271,59.3141,3774.0213,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",16,59.5278,59.3138,3681.6474,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",17,59.5259,59.3098,3613.275,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",18,59.5255,59.3048,3579.0887,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",19,59.5222,59.296,3512.1374,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",20,59.5209,59.3027,3460.4239,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",21,59.5259,59.3016,3483.241,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",22,59.5286,59.2996,3516.9535,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",23,59.5293,59.2971,3538.1126,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",0,59.5121,59.3219,3242.2005,204.0158
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",1,59.529,59.3194,3353.3649,229.8647
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",2,59.511,59.3162,3286.4926,130.0613
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",3,59.5012,59.3163,3250.5694,106.2893
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",4,59.491,59.3088,3244.727,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",5,59.4907,59.3164,3202.1718,70.2771
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",6,59.4934,59.3106,3248.1219,23.1917
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",7,59.4981,59.3193,3208.488,120.7062
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",8,59.5037,59.319,3233.7526,135.1815
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",9,59.5178,59.3193,3311.5204,205.4856
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",10,59.5398,59.3194,3441.0017,325.2297
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",11,59.5579,59.319,3586.905,450.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",12,59.5618,59.311,3710.8596,450.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",13,59.56,59.3072,3820.9977,408.7206
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",14,59.5571,59.3092,3810.9708,387.9295
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",15,59.5572,59.3081,3774.0213,398.9741
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",16,59.5585,59.3108,3681.6474,450.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",17,59.5572,59.3148,3613.275,450.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",18,59.558,59.3177,3579.0887,450.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",19,59.5527,59.3192,3512.1374,376.8359
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",20,59.5469,59.3189,3460.4239,309.5212
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",21,59.5516,59.3193,3483.241,324.1484
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",22,59.5566,59.3191,3516.9535,361.3321
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",23,59.533,59.3,3538.1126,68.8123
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",0,59.512,59.322,3242.2005,203.8692
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",1,59.529,59.3194,3353.3649,229.7181
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",2,59.5158,59.319,3286.4926,184.8743
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",3,59.5072,59.3193,3250.5694,161.1023
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",4,59.4899,59.3089,3244.727,0.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",5,59.4929,59.3176,3202.1718,89.7746
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",6,59.4929,59.3103,3248.1219,18.459
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",7,59.4982,59.3194,3208.488,120.5596
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",8,59.5038,59.3191,3233.7526,135.0349
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",9,59.5178,59.3194,3311.5204,205.339
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",10,59.5398,59.3195,3441.0017,325.0831
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",11,59.5585,59.3193,3586.905,457.0077
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",12,59.5699,59.3189,3710.8596,582.4275
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",13,59.5593,59.3073,3820.9977,398.7167
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",14,59.5558,59.309,3810.9708,372.0401
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",15,59.5564,59.3082,3774.0213,388.9701
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",16,59.5653,59.3181,3681.6474,566.4831
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",17,59.5584,59.3174,3613.275,496.3082
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",18,59.5584,59.3179,3579.0887,454.0644
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",19,59.5527,59.3192,3512.1374,376.6893
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",20,59.5469,59.3189,3460.4239,309.3746
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",21,59.5517,59.3193,3483.241,324.0018
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",22,59.5566,59.3191,3516.9535,361.1855
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",23,59.5315,59.2988,3538.1126,54.9196
+2025-04-07,v1.1 costs | conventional,0,59.4078,59.6071,1661.3444,0.0
+2025-04-07,v1.1 costs | conventional,1,59.3967,59.6026,1668.1342,0.0
+2025-04-07,v1.1 costs | conventional,2,59.3948,59.6092,1617.2892,0.0
+2025-04-07,v1.1 costs | conventional,3,59.3937,59.6114,1597.6301,0.0
+2025-04-07,v1.1 costs | conventional,4,59.3913,59.6066,1628.974,0.0
+2025-04-07,v1.1 costs | conventional,5,59.4005,59.6005,1687.3985,0.0
+2025-04-07,v1.1 costs | conventional,6,59.4184,59.6042,1713.2158,0.0
+2025-04-07,v1.1 costs | conventional,7,59.4427,59.6124,1727.6641,0.0
+2025-04-07,v1.1 costs | conventional,8,59.4476,59.5934,1892.9106,0.0
+2025-04-07,v1.1 costs | conventional,9,59.3621,59.2977,2892.9958,0.0
+2025-04-07,v1.1 costs | conventional,10,59.2445,58.7392,3475.7406,0.0
+2025-04-07,v1.1 costs | conventional,11,59.2124,58.6056,3558.0875,0.0
+2025-04-07,v1.1 costs | conventional,12,59.1386,58.4096,3642.882,0.0
+2025-04-07,v1.1 costs | conventional,13,59.0776,58.2048,3747.8881,0.0
+2025-04-07,v1.1 costs | conventional,14,59.0763,58.1802,3757.8361,0.0
+2025-04-07,v1.1 costs | conventional,15,59.0716,58.2025,3726.4132,0.0
+2025-04-07,v1.1 costs | conventional,16,59.0701,58.2518,3681.8843,0.0
+2025-04-07,v1.1 costs | conventional,17,59.111,58.4393,3566.2196,0.0
+2025-04-07,v1.1 costs | conventional,18,59.1584,58.5775,3499.3472,0.0
+2025-04-07,v1.1 costs | conventional,19,59.2985,59.2138,2916.2076,0.0
+2025-04-07,v1.1 costs | conventional,20,59.4318,59.6042,1755.5341,0.0
+2025-04-07,v1.1 costs | conventional,21,59.4563,59.6525,1477.8599,0.0
+2025-04-07,v1.1 costs | conventional,22,59.438,59.6309,1578.4448,0.0
+2025-04-07,v1.1 costs | conventional,23,59.4155,59.6059,1694.899,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=0",0,59.4078,59.6071,1661.3444,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=0",1,59.3964,59.6024,1668.1342,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=0",2,59.3945,59.609,1617.2892,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=0",3,59.3937,59.6114,1597.6301,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=0",4,59.3913,59.6066,1628.974,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=0",5,59.4005,59.6005,1687.3985,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=0",6,59.4184,59.6042,1713.2158,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=0",7,59.4427,59.6124,1727.6641,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=0",8,59.4476,59.5934,1892.9106,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=0",9,59.3621,59.2977,2892.9958,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=0",10,59.3115,58.8257,3475.7406,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=0",11,59.3069,58.7255,3558.0875,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=0",12,59.3021,58.6094,3642.882,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=0",13,59.2993,58.4516,3747.8881,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=0",14,59.2975,58.4163,3757.8361,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=0",15,59.2954,58.449,3726.4132,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=0",16,59.2938,58.5126,3681.8843,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=0",17,59.2965,58.671,3566.2196,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=0",18,59.2996,58.7578,3499.3472,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=0",19,59.3054,59.2197,2916.2076,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=0",20,59.4308,59.6034,1755.5341,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=0",21,59.4563,59.6525,1477.8599,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=0",22,59.438,59.6309,1578.4448,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=0",23,59.4155,59.6059,1694.899,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=0",0,59.4078,59.6071,1661.3444,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=0",1,59.3964,59.6024,1668.1342,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=0",2,59.3945,59.609,1617.2892,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=0",3,59.3939,59.6116,1597.6301,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=0",4,59.3932,59.6061,1628.974,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=0",5,59.4005,59.6005,1687.3985,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=0",6,59.4184,59.6042,1713.2158,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=0",7,59.4427,59.6124,1727.6641,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=0",8,59.4476,59.5934,1892.9106,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=0",9,59.3732,59.313,2892.9958,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=0",10,59.4356,59.121,3475.7406,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=0",11,59.4448,59.0871,3558.0875,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=0",12,59.4524,59.0512,3642.882,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=0",13,59.4636,59.0089,3747.8881,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=0",14,59.4641,59.0003,3757.2329,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=0",15,59.4575,59.0082,3721.4279,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=0",16,59.4536,59.0221,3680.7719,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=0",17,59.4409,59.0655,3565.5376,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=0",18,59.4337,59.0926,3499.3472,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=0",19,59.3376,59.2615,2916.2076,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=0",20,59.4308,59.6034,1755.5341,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=0",21,59.4563,59.6525,1477.8599,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=0",22,59.438,59.6309,1578.4448,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=0",23,59.4155,59.6059,1694.899,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=4",0,59.4325,59.617,1661.3444,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=4",1,59.4231,59.613,1668.1342,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=4",2,59.4177,59.6177,1617.2892,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=4",3,59.4146,59.6194,1597.6301,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=4",4,59.4156,59.6156,1628.974,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=4",5,59.428,59.6118,1687.3985,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=4",6,59.4453,59.6157,1713.2158,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=4",7,59.4669,59.6227,1727.6641,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=4",8,59.4732,59.6049,1892.9106,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=4",9,59.3949,59.3312,2892.9958,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=4",10,59.3108,58.8229,3475.7406,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=4",11,59.3052,58.7206,3558.0875,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=4",12,59.2989,58.6035,3642.882,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=4",13,59.2957,58.4478,3747.8881,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=4",14,59.294,58.415,3757.8361,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=4",15,59.292,58.4457,3726.4132,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=4",16,59.292,58.5085,3681.8843,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=4",17,59.2942,58.6633,3566.2196,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=4",18,59.2969,58.7512,3499.3472,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=4",19,59.3272,59.2427,2916.2076,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=4",20,59.4407,59.6079,1755.5341,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=4",21,59.4624,59.6553,1477.8599,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=4",22,59.4531,59.6366,1578.4448,0.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=4",23,59.4418,59.6164,1694.899,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=4",0,59.4325,59.617,1661.3444,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=4",1,59.4231,59.613,1668.1342,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=4",2,59.4177,59.6177,1617.2892,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=4",3,59.4146,59.6194,1597.6301,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=4",4,59.4162,59.6154,1628.974,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=4",5,59.428,59.6118,1687.3985,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=4",6,59.4453,59.6157,1713.2158,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=4",7,59.4669,59.6227,1727.6641,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=4",8,59.4732,59.6049,1892.9106,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=4",9,59.4056,59.3462,2892.9958,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=4",10,59.4362,59.1211,3475.7406,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=4",11,59.4446,59.0859,3558.0875,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=4",12,59.4523,59.0492,3642.882,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=4",13,59.4631,59.0061,3746.9216,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=4",14,59.4643,58.9976,3757.8361,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=4",15,59.4592,59.0039,3725.2984,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=4",16,59.4521,59.0188,3681.8843,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=4",17,59.441,59.0627,3566.2196,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=4",18,59.434,59.0908,3499.3472,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=4",19,59.341,59.2629,2916.2076,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=4",20,59.4407,59.6078,1755.5341,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=4",21,59.4621,59.6551,1477.8599,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=4",22,59.4531,59.6366,1578.4448,0.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=4",23,59.4418,59.6164,1694.899,0.0
+2025-04-07,full fuel curve | conventional,0,59.4027,59.6048,1661.3444,0.0
+2025-04-07,full fuel curve | conventional,1,59.3901,59.5992,1668.1342,0.0
+2025-04-07,full fuel curve | conventional,2,59.3892,59.6065,1617.2892,0.0
+2025-04-07,full fuel curve | conventional,3,59.3873,59.6088,1597.6301,0.0
+2025-04-07,full fuel curve | conventional,4,59.3873,59.6034,1628.974,0.0
+2025-04-07,full fuel curve | conventional,5,59.3929,59.5973,1687.3985,0.0
+2025-04-07,full fuel curve | conventional,6,59.4117,59.6016,1713.2158,0.0
+2025-04-07,full fuel curve | conventional,7,59.4368,59.6092,1727.6641,0.0
+2025-04-07,full fuel curve | conventional,8,59.4422,59.5908,1892.9106,0.0
+2025-04-07,full fuel curve | conventional,9,59.3515,59.2862,2892.9958,0.0
+2025-04-07,full fuel curve | conventional,10,59.2331,58.7246,3475.7406,0.0
+2025-04-07,full fuel curve | conventional,11,59.1755,58.5587,3558.0875,0.0
+2025-04-07,full fuel curve | conventional,12,59.1229,58.3912,3642.882,0.0
+2025-04-07,full fuel curve | conventional,13,59.068,58.1928,3747.8881,0.0
+2025-04-07,full fuel curve | conventional,14,59.0629,58.1613,3757.8361,0.0
+2025-04-07,full fuel curve | conventional,15,59.0704,58.1984,3726.4132,0.0
+2025-04-07,full fuel curve | conventional,16,59.0607,58.2399,3681.8843,0.0
+2025-04-07,full fuel curve | conventional,17,59.0966,58.4221,3566.2196,0.0
+2025-04-07,full fuel curve | conventional,18,59.1427,58.5564,3499.3472,0.0
+2025-04-07,full fuel curve | conventional,19,59.2852,59.1962,2916.2076,0.0
+2025-04-07,full fuel curve | conventional,20,59.4264,59.6014,1755.5341,0.0
+2025-04-07,full fuel curve | conventional,21,59.4509,59.6508,1477.8599,0.0
+2025-04-07,full fuel curve | conventional,22,59.432,59.6287,1578.4448,0.0
+2025-04-07,full fuel curve | conventional,23,59.4087,59.6021,1694.899,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=0",0,59.4027,59.6048,1661.3444,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=0",1,59.3911,59.5991,1668.1342,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=0",2,59.3892,59.6065,1617.2892,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=0",3,59.3873,59.6088,1597.6301,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=0",4,59.3873,59.6034,1628.974,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=0",5,59.3929,59.5973,1687.3985,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=0",6,59.4118,59.6016,1713.2158,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=0",7,59.4368,59.6092,1727.6641,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=0",8,59.4427,59.5902,1892.9106,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=0",9,59.3515,59.2862,2892.9958,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=0",10,59.3118,58.8259,3475.7406,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=0",11,59.3066,58.7251,3558.0875,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=0",12,59.3018,58.6091,3642.882,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=0",13,59.2999,58.4519,3747.8881,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=0",14,59.2975,58.4163,3757.8361,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=0",15,59.2954,58.449,3726.4132,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=0",16,59.2945,58.513,3681.8843,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=0",17,59.2961,58.6706,3566.2196,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=0",18,59.3005,58.7587,3499.3472,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=0",19,59.303,59.2187,2916.2076,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=0",20,59.4259,59.601,1755.5341,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=0",21,59.4509,59.6508,1477.8599,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=0",22,59.432,59.6287,1578.4448,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=0",23,59.4088,59.6022,1694.899,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=0",0,59.4027,59.6048,1661.3444,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=0",1,59.3901,59.5992,1668.1342,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=0",2,59.3892,59.6065,1617.2892,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=0",3,59.3873,59.6088,1597.6301,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=0",4,59.3873,59.6034,1628.974,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=0",5,59.3929,59.5973,1687.3985,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=0",6,59.4118,59.6016,1713.2158,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=0",7,59.4368,59.6092,1727.6641,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=0",8,59.4427,59.5902,1892.9106,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=0",9,59.3654,59.3047,2892.9958,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=0",10,59.4354,59.121,3475.54,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=0",11,59.4444,59.0866,3558.0243,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=0",12,59.4523,59.0511,3642.8475,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=0",13,59.4636,59.0089,3747.8881,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=0",14,59.4641,59.0003,3757.2329,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=0",15,59.4575,59.0082,3721.4279,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=0",16,59.4536,59.0221,3680.7719,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=0",17,59.4409,59.0655,3565.5376,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=0",18,59.4338,59.0929,3499.3472,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=0",19,59.3375,59.2614,2916.2076,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=0",20,59.4259,59.601,1755.5341,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=0",21,59.4513,59.6506,1477.8599,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=0",22,59.432,59.6287,1578.4448,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=0",23,59.4086,59.6021,1694.899,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=4",0,59.4281,59.6149,1661.3444,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=4",1,59.4192,59.6107,1668.1342,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=4",2,59.4137,59.616,1617.2892,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=4",3,59.4089,59.617,1597.6301,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=4",4,59.4117,59.6132,1628.974,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=4",5,59.4225,59.6088,1687.3985,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=4",6,59.4413,59.6131,1713.2158,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=4",7,59.4629,59.6205,1727.6641,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=4",8,59.4675,59.6026,1892.9106,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=4",9,59.386,59.3214,2892.9958,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=4",10,59.3106,58.8225,3475.7406,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=4",11,59.3048,58.72,3558.0875,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=4",12,59.2992,58.6036,3642.882,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=4",13,59.296,58.447,3747.8881,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=4",14,59.2937,58.4143,3757.8361,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=4",15,59.2918,58.4451,3726.4132,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=4",16,59.2917,58.5083,3681.8843,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=4",17,59.2936,58.6642,3566.2196,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=4",18,59.2968,58.7509,3499.3472,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=4",19,59.3156,59.2298,2916.2076,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=4",20,59.4354,59.6052,1755.5341,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=4",21,59.4591,59.6534,1477.8599,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=4",22,59.4487,59.6344,1578.4448,0.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=4",23,59.4348,59.6137,1694.899,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=4",0,59.4281,59.6149,1661.3444,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=4",1,59.4174,59.6101,1668.1342,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=4",2,59.4119,59.6153,1617.2892,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=4",3,59.4089,59.617,1597.6301,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=4",4,59.4117,59.6132,1628.974,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=4",5,59.4225,59.6088,1687.3985,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=4",6,59.4406,59.6134,1713.2158,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=4",7,59.4629,59.6205,1727.6641,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=4",8,59.4679,59.6029,1892.9106,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=4",9,59.3991,59.3404,2892.9958,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=4",10,59.4363,59.1194,3475.7406,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=4",11,59.4432,59.0858,3554.8382,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=4",12,59.4536,59.0489,3642.882,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=4",13,59.4631,59.0061,3746.9216,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=4",14,59.4638,58.997,3757.7976,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=4",15,59.4592,59.0039,3725.2984,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=4",16,59.4521,59.0188,3681.8843,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=4",17,59.4406,59.0625,3565.694,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=4",18,59.4333,59.09,3499.2882,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=4",19,59.3395,59.2611,2916.2076,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=4",20,59.4354,59.6052,1755.5341,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=4",21,59.4591,59.6534,1477.8599,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=4",22,59.4487,59.6344,1578.4448,0.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=4",23,59.4363,59.6141,1694.899,0.0
+2025-04-07,all unit costs | conventional,0,59.4338,59.6196,1661.3444,0.0
+2025-04-07,all unit costs | conventional,1,59.4314,59.6176,1668.1342,0.0
+2025-04-07,all unit costs | conventional,2,59.4297,59.6245,1617.2892,0.0
+2025-04-07,all unit costs | conventional,3,59.429,59.6267,1597.6301,0.0
+2025-04-07,all unit costs | conventional,4,59.4293,59.6224,1628.974,0.0
+2025-04-07,all unit costs | conventional,5,59.4323,59.6154,1687.3985,0.0
+2025-04-07,all unit costs | conventional,6,59.4378,59.6132,1713.2158,0.0
+2025-04-07,all unit costs | conventional,7,59.4444,59.6131,1727.6641,0.0
+2025-04-07,all unit costs | conventional,8,59.4495,59.5941,1892.9106,0.0
+2025-04-07,all unit costs | conventional,9,59.3928,59.3322,2892.9958,0.0
+2025-04-07,all unit costs | conventional,10,59.3899,58.9247,3475.7406,0.0
+2025-04-07,all unit costs | conventional,11,59.3859,58.8113,3558.0875,0.0
+2025-04-07,all unit costs | conventional,12,59.3838,58.653,3642.882,0.0
+2025-04-07,all unit costs | conventional,13,59.3811,58.4585,3747.8881,0.0
+2025-04-07,all unit costs | conventional,14,59.3792,58.4214,3757.8361,0.0
+2025-04-07,all unit costs | conventional,15,59.3775,58.4547,3726.4132,0.0
+2025-04-07,all unit costs | conventional,16,59.3775,58.5277,3681.8843,0.0
+2025-04-07,all unit costs | conventional,17,59.3794,58.7355,3566.2196,0.0
+2025-04-07,all unit costs | conventional,18,59.3819,58.8512,3499.3472,0.0
+2025-04-07,all unit costs | conventional,19,59.383,59.3073,2916.2076,0.0
+2025-04-07,all unit costs | conventional,20,59.4411,59.6087,1755.5341,0.0
+2025-04-07,all unit costs | conventional,21,59.4543,59.652,1477.8599,0.0
+2025-04-07,all unit costs | conventional,22,59.4473,59.6348,1578.4448,0.0
+2025-04-07,all unit costs | conventional,23,59.4362,59.6154,1694.899,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=0",0,59.4338,59.6196,1661.3444,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=0",1,59.4314,59.6176,1668.1342,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=0",2,59.429,59.6238,1617.2892,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=0",3,59.4283,59.626,1597.6301,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=0",4,59.4287,59.6224,1628.974,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=0",5,59.4317,59.6148,1687.3985,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=0",6,59.4372,59.6126,1713.2158,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=0",7,59.4426,59.6125,1727.6641,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=0",8,59.4478,59.5926,1892.9106,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=0",9,59.3921,59.3316,2892.9958,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=0",10,59.3892,58.9241,3475.7406,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=0",11,59.3866,58.8113,3558.0875,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=0",12,59.3832,58.653,3642.882,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=0",13,59.3805,58.4585,3747.8881,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=0",14,59.3786,58.4213,3757.8361,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=0",15,59.3769,58.4546,3726.4132,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=0",16,59.3769,58.5276,3681.8843,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=0",17,59.3787,58.7355,3566.2196,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=0",18,59.3821,58.8524,3499.3472,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=0",19,59.3833,59.3065,2916.2076,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=0",20,59.441,59.6085,1755.5341,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=0",21,59.4539,59.6517,1477.8599,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=0",22,59.4473,59.6348,1578.4448,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=0",23,59.4362,59.6154,1694.899,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",0,59.4402,59.6221,1661.3444,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",1,59.4389,59.6208,1668.1342,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",2,59.4373,59.6273,1617.2892,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",3,59.4366,59.6296,1597.6301,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",4,59.4297,59.6226,1628.974,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",5,59.4327,59.6157,1687.3985,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",6,59.4382,59.6135,1713.2158,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",7,59.4447,59.6134,1727.6641,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",8,59.4487,59.5934,1892.9106,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",9,59.4301,59.3772,2892.9958,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",10,59.4584,59.157,3475.7406,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",11,59.4609,59.1129,3558.0875,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",12,59.4623,59.0674,3642.882,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",13,59.4649,59.0105,3747.8881,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",14,59.4642,59.0002,3757.7582,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",15,59.4622,59.0116,3726.4132,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",16,59.4605,59.0331,3681.8843,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",17,59.4567,59.092,3566.2196,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",18,59.4553,59.1274,3499.3472,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",19,59.4226,59.3575,2916.2076,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",20,59.4433,59.6098,1755.5341,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",21,59.4556,59.6524,1477.8599,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",22,59.4492,59.6361,1578.4448,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",23,59.4425,59.6185,1694.899,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=4",0,59.4554,59.6274,1661.3444,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=4",1,59.4538,59.6264,1668.1342,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=4",2,59.4493,59.6311,1617.2892,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=4",3,59.4465,59.6333,1597.6301,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=4",4,59.4485,59.6296,1628.974,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=4",5,59.455,59.6241,1687.3985,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=4",6,59.4605,59.6227,1713.2158,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=4",7,59.4678,59.6228,1727.6641,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=4",8,59.4733,59.605,1892.9106,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=4",9,59.4219,59.362,2892.9958,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=4",10,59.4058,58.9411,3475.7406,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=4",11,59.4047,58.8172,3558.0875,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=4",12,59.4072,58.6552,3642.882,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=4",13,59.4118,58.4628,3747.8881,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=4",14,59.4113,58.4263,3757.8361,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=4",15,59.4083,58.4592,3726.4132,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=4",16,59.4071,58.5316,3681.8843,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=4",17,59.4077,58.7378,3566.2196,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=4",18,59.4054,58.8658,3499.3472,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=4",19,59.4025,59.3271,2916.2076,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=4",20,59.4493,59.6121,1755.5341,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=4",21,59.4619,59.6547,1477.8599,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=4",22,59.4605,59.6403,1578.4448,0.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=4",23,59.4588,59.6245,1694.899,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=4",0,59.4547,59.6274,1661.3444,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=4",1,59.4531,59.6259,1668.1342,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=4",2,59.4485,59.6311,1617.2892,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=4",3,59.4469,59.6328,1597.6301,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=4",4,59.4494,59.6297,1628.974,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=4",5,59.4538,59.6242,1687.3985,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=4",6,59.4614,59.6228,1713.2158,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=4",7,59.4687,59.6228,1727.6641,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=4",8,59.4742,59.6049,1892.9106,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=4",9,59.4348,59.381,2892.9958,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=4",10,59.4476,59.1388,3475.7406,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=4",11,59.4524,59.0971,3558.0875,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=4",12,59.4589,59.0593,3642.882,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=4",13,59.4677,59.0126,3747.8881,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=4",14,59.4655,59.0037,3757.8361,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=4",15,59.4636,59.0119,3726.4132,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=4",16,59.4622,59.032,3681.8843,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=4",17,59.4563,59.0891,3566.2196,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=4",18,59.4519,59.1205,3499.3472,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=4",19,59.4159,59.347,2916.2076,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=4",20,59.4494,59.6122,1755.5341,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=4",21,59.4617,59.6545,1477.8599,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=4",22,59.4619,59.6403,1578.4448,0.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=4",23,59.4581,59.6246,1694.899,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",0,59.4374,59.6204,1661.3444,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",1,59.435,59.619,1668.1342,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",2,59.4334,59.6254,1617.2892,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",3,59.4326,59.6283,1597.6301,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",4,59.4299,59.6227,1628.974,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",5,59.4329,59.6158,1687.3985,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",6,59.4383,59.6136,1713.2158,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",7,59.4449,59.6127,1727.6641,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",8,59.4489,59.5936,1892.9106,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",9,59.4226,59.3669,2892.9958,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",10,59.4212,58.9583,3475.7406,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",11,59.4176,58.8182,3558.0875,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",12,59.4145,58.6561,3642.882,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",13,59.4121,58.463,3747.8881,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",14,59.4104,58.4264,3757.8361,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",15,59.4089,58.4597,3726.4132,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",16,59.4089,58.5322,3681.8843,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",17,59.4106,58.7383,3566.2196,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",18,59.4128,58.8664,3499.3472,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",19,59.4139,59.3425,2916.2076,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",20,59.4421,59.6087,1755.5341,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",21,59.4556,59.6524,1477.8599,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",22,59.4479,59.6354,1578.4448,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",23,59.4398,59.6168,1694.899,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",0,59.4356,59.6204,1661.3444,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",1,59.4343,59.6191,1668.1342,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",2,59.4326,59.6254,1617.2892,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",3,59.4319,59.6276,1597.6301,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",4,59.4296,59.6226,1628.974,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",5,59.4326,59.6157,1687.3985,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",6,59.4381,59.6135,1713.2158,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",7,59.4447,59.6134,1727.6641,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",8,59.4487,59.5934,1892.9106,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",9,59.3928,59.3322,2892.9958,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",10,59.4791,59.3077,3475.7406,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",11,59.4829,59.3072,3558.0875,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",12,59.4854,59.3064,3642.882,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",13,59.4884,59.3226,3747.8881,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",14,59.488,59.3271,3757.8361,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",15,59.4872,59.3188,3726.4132,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",16,59.4852,59.3046,3681.8843,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",17,59.482,59.3084,3566.2196,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",18,59.4788,59.3066,3499.3472,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",19,59.3874,59.3158,2916.2076,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",20,59.4411,59.6087,1755.5341,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",21,59.4543,59.652,1477.8599,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",22,59.4473,59.6348,1578.4448,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",23,59.4379,59.6162,1694.899,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",0,59.433,59.619,1661.3444,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",1,59.4317,59.6177,1668.1342,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",2,59.4301,59.6239,1617.2892,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",3,59.4293,59.6268,1597.6301,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",4,59.4297,59.6225,1628.974,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",5,59.4327,59.6156,1687.3985,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",6,59.437,59.6134,1713.2158,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",7,59.4436,59.6125,1727.6641,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",8,59.4488,59.5934,1892.9106,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",9,59.3958,59.3353,2892.9958,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",10,59.4802,59.3097,3475.7406,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",11,59.4838,59.3072,3558.0875,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",12,59.4865,59.3072,3642.882,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",13,59.4895,59.3164,3747.8881,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",14,59.4895,59.3231,3757.8361,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",15,59.4879,59.309,3726.4132,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",16,59.4864,59.3057,3681.8843,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",17,59.4829,59.3072,3566.2196,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",18,59.4794,59.3047,3499.3472,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",19,59.3883,59.3132,2916.2076,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",20,59.4411,59.6079,1755.5341,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",21,59.4536,59.6519,1477.8599,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",22,59.4465,59.6348,1578.4448,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",23,59.4354,59.6148,1694.899,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",0,59.4341,59.6191,1661.3444,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",1,59.4317,59.6178,1668.1342,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",2,59.43,59.6241,1617.2892,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",3,59.4293,59.627,1597.6301,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",4,59.4285,59.6223,1628.974,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",5,59.4316,59.6147,1687.3985,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",6,59.4371,59.6125,1713.2158,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",7,59.4425,59.6124,1727.6641,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",8,59.4477,59.5934,1892.9106,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",9,59.3925,59.3319,2892.9958,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",10,59.4788,59.3075,3475.7406,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",11,59.4827,59.3072,3558.0875,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",12,59.4852,59.3063,3642.882,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",13,59.4881,59.3231,3747.8881,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",14,59.4877,59.3274,3757.8361,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",15,59.4869,59.3194,3726.4132,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",16,59.4849,59.3045,3681.8843,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",17,59.4817,59.3084,3566.2196,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",18,59.4785,59.3067,3499.3472,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",19,59.3888,59.3159,2916.2076,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",20,59.4411,59.6087,1755.5341,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",21,59.4543,59.652,1477.8599,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",22,59.4473,59.6348,1578.4448,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",23,59.4365,59.6157,1694.899,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",0,59.4564,59.6286,1661.3444,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",1,59.4549,59.6276,1668.1342,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",2,59.4515,59.6324,1617.2892,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",3,59.4487,59.6341,1597.6301,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",4,59.4495,59.63,1628.974,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",5,59.4549,59.6251,1687.3985,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",6,59.4625,59.6237,1713.2158,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",7,59.4687,59.623,1727.6641,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",8,59.4742,59.6058,1892.9106,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",9,59.4333,59.376,2892.9958,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",10,59.4208,58.957,3475.7406,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",11,59.4171,58.8181,3558.0875,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",12,59.4207,58.6567,3642.882,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",13,59.4249,58.4652,3747.8881,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",14,59.422,58.429,3757.8361,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",15,59.4204,58.4619,3726.4132,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",16,59.4193,58.534,3681.8843,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",17,59.4198,58.7393,3566.2196,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",18,59.419,58.8668,3499.3472,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",19,59.415,59.3423,2916.2076,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",20,59.4494,59.6122,1755.5341,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",21,59.4625,59.6547,1477.8599,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",22,59.4633,59.6409,1578.4448,0.0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",23,59.462,59.6256,1694.899,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",0,59.4551,59.627,1661.3444,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",1,59.4525,59.626,1668.1342,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",2,59.4479,59.6306,1617.2892,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",3,59.4462,59.6329,1597.6301,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",4,59.4487,59.6298,1628.974,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",5,59.4553,59.6243,1687.3985,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",6,59.4607,59.6229,1713.2158,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",7,59.4681,59.623,1727.6641,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",8,59.4736,59.6052,1892.9106,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",9,59.4208,59.3608,2892.9958,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",10,59.4873,59.3139,3475.7406,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",11,59.4936,59.3074,3558.0875,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",12,59.4994,59.3033,3642.882,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",13,59.5064,59.2953,3747.8881,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",14,59.5073,59.2942,3757.8361,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",15,59.504,59.296,3726.4132,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",16,59.5035,59.2993,3681.8843,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",17,59.4981,59.3089,3566.2196,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",18,59.4933,59.3128,3499.3472,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",19,59.4013,59.3258,2916.2076,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",20,59.4506,59.6123,1755.5341,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",21,59.4617,59.6545,1477.8599,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",22,59.4598,59.6393,1578.4448,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",23,59.4576,59.6242,1694.899,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",0,59.4562,59.6284,1661.3444,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",1,59.4546,59.6274,1668.1342,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",2,59.4494,59.6312,1617.2892,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",3,59.4467,59.6335,1597.6301,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",4,59.4492,59.6298,1628.974,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",5,59.4547,59.6248,1687.3985,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",6,59.4622,59.6234,1713.2158,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",7,59.4685,59.6235,1727.6641,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",8,59.4739,59.6056,1892.9106,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",9,59.4218,59.3618,2892.9958,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",10,59.4882,59.3145,3475.7406,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",11,59.493,59.3081,3558.0875,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",12,59.5003,59.3026,3642.882,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",13,59.5073,59.296,3747.8881,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",14,59.5052,59.2949,3757.8361,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",15,59.5049,59.2967,3726.4132,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",16,59.5029,59.3001,3681.8843,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",17,59.4989,59.3095,3566.2196,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",18,59.4957,59.314,3499.3472,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",19,59.4046,59.3295,2916.2076,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",20,59.4494,59.6122,1755.5341,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",21,59.4625,59.6547,1477.8599,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",22,59.4633,59.6409,1578.4448,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",23,59.4617,59.6254,1694.899,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",0,59.4554,59.6284,1661.3444,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",1,59.4538,59.6268,1668.1342,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",2,59.4503,59.6321,1617.2892,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",3,59.447,59.6329,1597.6301,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",4,59.4495,59.6297,1628.974,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",5,59.4539,59.6242,1687.3985,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",6,59.4614,59.6228,1713.2158,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",7,59.4688,59.6228,1727.6641,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",8,59.4743,59.605,1892.9106,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",9,59.422,59.362,2892.9958,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",10,59.4884,59.3146,3475.7406,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",11,59.4932,59.3082,3558.0875,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",12,59.5005,59.3027,3642.882,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",13,59.5075,59.2961,3747.8881,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",14,59.5054,59.2951,3757.8361,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",15,59.5051,59.2968,3726.4132,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",16,59.5031,59.3002,3681.8843,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",17,59.4991,59.3096,3566.2196,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",18,59.4943,59.3135,3499.3472,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",19,59.4048,59.3297,2916.2076,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",20,59.4499,59.6126,1755.5341,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",21,59.4624,59.6547,1477.8599,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",22,59.4605,59.6398,1578.4448,0.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",23,59.4609,59.6255,1694.899,0.0

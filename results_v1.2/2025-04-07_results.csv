@@ -1,0 +1,24 @@
+day,case,status,cost_k,fuel_k,start_k,gap_pct,spill_MWh,min_inertia_GWs,mean_units_on,ffr_max_MW,ffr_mean_MW,unserved_MWh,solve_s,extra_cost_pct,hours_below_100
+2025-04-07,v1.1 costs | conventional,Optimal,9240.202,9240.202,0.0,0.0469,-0.0,60.7933,74.4583,0.0,0.0,0.0,27.7983,0.0,10
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=0",Optimal,9387.5477,9387.5477,0.0,0.0346,-0.0,100.0429,78.4583,0.0,0.0,0.0,10.857,1.5946,0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=0",Optimal,9703.8163,9703.8163,0.0,0.0191,73.8274,106.1922,86.9583,0.0,0.0,0.0,13.9793,5.0174,0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=4",Optimal,9317.5588,9317.5588,0.0,0.0315,0.0,100.0358,76.25,0.0,0.0,0.0,16.9737,0.8372,0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=4",Optimal,9587.375,9587.375,0.0,0.03,20.8132,107.7173,83.8333,0.0,0.0,0.0,14.4544,3.7572,0
+2025-04-07,full fuel curve | conventional,Optimal,9482.7821,9482.7821,0.0,0.0172,-0.0,59.2264,87.4167,0.0,0.0,0.0,70.2611,0.0,10
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=0",Optimal,9618.3658,9618.3658,0.0,0.0263,-0.0,100.0019,90.0417,0.0,0.0,0.0,33.2632,1.4298,0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=0",Optimal,9927.0615,9927.0615,0.0,0.013,76.8097,106.0661,97.75,0.0,0.0,0.0,31.3966,4.6851,0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=4",Optimal,9555.3195,9555.3195,0.0,0.0199,0.0,100.0114,88.5417,0.0,0.0,0.0,35.6915,0.7649,0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=4",Optimal,9811.6008,9811.6008,0.0,0.0252,59.5363,106.9049,94.8333,0.0,0.0,0.0,21.7183,3.4675,0
+2025-04-07,all unit costs | conventional,Optimal,10341.9039,9942.6703,399.2336,0.0437,-0.0,125.4936,95.625,0.0,0.0,0.0,28.8283,0.0,0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=0",Optimal,10340.4722,9941.2719,399.2003,0.0308,-0.0,125.327,95.9167,0.0,0.0,0.0,27.8257,-0.0138,0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",Optimal,10353.4164,10080.2886,273.1279,0.036,0.7791,136.6458,95.2083,0.0,0.0,0.0,39.855,0.1113,0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=4",Optimal,10339.9645,9940.7642,399.2003,0.0256,-0.0,132.1579,95.9167,0.0,0.0,0.0,31.0386,-0.0188,0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=4",Optimal,10343.4876,9940.7863,397.659,0.0606,0.0,132.1931,94.1667,0.0,0.0,0.5042,32.034,0.0153,0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",Optimal,10354.8148,10102.3273,252.4875,0.0192,-0.0,138.3911,95.625,0.0,0.0,0.0,36.5464,0.1248,0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",Optimal,10343.2827,9944.0492,399.2336,0.0579,-0.0,125.4936,95.8333,0.0,0.0,0.0,35.5889,0.0133,0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",Optimal,10343.2001,9951.8559,386.302,0.0581,-0.0,126.3225,94.5417,0.0,0.0,0.5042,33.5692,0.0125,0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",Optimal,10341.9912,9941.7816,400.2096,0.0455,-0.0,125.4111,95.4167,0.0,0.0,0.0,40.8295,0.0008,0
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",Optimal,10348.854,10013.3222,335.5318,0.0751,0.0,138.5326,97.6667,0.0,0.0,0.0,39.3956,0.0672,0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",Optimal,10339.8693,9937.2336,402.6357,0.0249,0.0,131.8177,94.75,0.0,0.0,0.0,44.1304,-0.0197,0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",Optimal,10344.5094,9942.015,402.4944,0.0699,0.0,132.109,94.8333,0.0,0.0,0.0,43.9279,0.0252,0
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",Optimal,10343.6718,9942.2578,401.4141,0.0618,0.0,132.164,94.3333,0.0,0.0,0.0,41.1925,0.0171,0

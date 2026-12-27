@@ -1,0 +1,70 @@
+day,case,E1_lowest_Hz,E1_hours_below_59_3,E2_lowest_Hz,E2_hours_below_59_3,E2_largest_loss_MW,E2_max_initial_rocof,battery_max_MW,battery_mean_MW,battery_max_for_59_4_MW,governor_reserve_max_MW
+2025-03-06,v1.1 costs | conventional,58.801,24,57.3066,24,4287.6041,3.3439,0.0,0.0,,1400.0
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=0",59.2829,6,57.6659,24,4287.6041,1.2853,0.0,0.0,,4080.704
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=0",59.3367,0,58.9165,24,4103.7041,0.825,0.0,0.0,1024.6582,2089.1584
+2025-03-06,"v1.1 costs | trip, inertia rule | k_em=4",59.3126,0,57.6686,23,4287.6041,1.1696,0.0,0.0,,1400.0
+2025-03-06,"v1.1 costs | trip+fault, inertia rule | k_em=4",59.4215,0,58.8043,22,4284.5964,0.825,0.0,0.0,1226.0742,2181.2491
+2025-03-06,full fuel curve | conventional,58.9199,24,57.4344,24,4287.6041,2.7652,0.0,0.0,,1400.0
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=0",59.2829,6,57.6658,24,4287.6041,1.2862,0.0,0.0,,4077.312
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=0",59.3377,0,58.9168,24,4102.9822,0.825,0.0,0.0,1024.6582,2088.7909
+2025-03-06,"full fuel curve | trip, inertia rule | k_em=4",59.3418,0,57.6718,23,4287.6041,1.0966,0.0,0.0,,1400.0
+2025-03-06,"full fuel curve | trip+fault, inertia rule | k_em=4",59.42,0,58.8066,23,4284.5964,0.825,0.0,0.0,1226.0742,2341.7551
+2025-03-06,all unit costs | conventional,59.1347,24,57.6358,24,4287.6041,1.8859,0.0,0.0,,1400.0
+2025-03-06,"all unit costs | trip, inertia rule | k_em=0",59.2828,6,57.6658,24,4287.6041,1.2856,0.0,0.0,,1400.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",59.401,0,59.0205,23,3707.4467,0.825,0.0,0.0,824.707,1887.4274
+2025-03-06,"all unit costs | trip, inertia rule | k_em=4",59.4074,0,57.683,23,4287.6041,0.9349,0.0,0.0,,1400.0
+2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=4",59.4371,0,58.8095,22,4287.6041,0.825,0.0,0.0,1212.1582,2182.7803
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",59.3993,0,58.0105,23,4125.0419,0.8952,0.0,0.0,,1400.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",59.4048,0,59.305,0,3822.0398,0.9037,0.0,0.0,458.4961,5355.264
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",59.3943,0,59.3076,0,3909.7999,1.0546,450.0,276.3058,1017.627,4622.76
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",59.3922,0,59.3137,0,4287.6041,1.2856,1346.0344,758.2889,1965.6633,4124.23
+2025-03-06,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",59.4074,0,57.683,23,4287.6041,0.9349,0.0,0.0,,1400.0
+2025-03-06,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",59.4482,0,59.2955,0,4058.4779,0.708,0.0,0.0,405.0293,4119.584
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",59.4302,0,59.2993,0,4270.5622,0.7933,450.0,233.2617,813.2812,3736.9875
+2025-03-06,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",59.427,0,59.2999,0,4287.6041,0.9347,1229.9376,604.7199,1466.5099,2479.6555
+2025-04-05,v1.1 costs | conventional,59.1505,24,58.3164,24,3820.9977,1.6038,0.0,0.0,,1400.0
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=0",59.2874,6,58.4655,24,3820.9977,1.1453,0.0,0.0,,1400.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=0",59.3834,0,59.0192,24,3820.9977,0.825,0.0,0.0,856.2012,1945.2352
+2025-04-05,"v1.1 costs | trip, inertia rule | k_em=4",59.4074,0,58.4823,24,3820.9977,0.8306,0.0,0.0,,1400.0
+2025-04-05,"v1.1 costs | trip+fault, inertia rule | k_em=4",59.4384,0,59.0028,23,3820.9977,0.8151,0.0,0.0,908.9355,1945.2352
+2025-04-05,full fuel curve | conventional,59.13,24,58.297,24,3820.9977,1.6687,0.0,0.0,,1400.0
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=0",59.2882,4,58.4659,24,3820.9977,1.1438,0.0,0.0,,1400.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=0",59.3809,0,59.0203,24,3820.9977,0.825,0.0,0.0,854.0039,1945.2352
+2025-04-05,"full fuel curve | trip, inertia rule | k_em=4",59.4023,0,58.4816,24,3820.9977,0.8486,0.0,0.0,,1400.0
+2025-04-05,"full fuel curve | trip+fault, inertia rule | k_em=4",59.4345,0,58.9976,24,3820.9977,0.8247,0.0,0.0,919.9219,1945.2352
+2025-04-05,all unit costs | conventional,59.2471,24,58.4312,24,3820.9977,1.2639,0.0,0.0,,1400.0
+2025-04-05,"all unit costs | trip, inertia rule | k_em=0",59.2877,6,58.4655,24,3820.9977,1.1455,0.0,0.0,,1400.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",59.4166,0,59.0506,24,3709.5372,0.825,0.0,0.0,796.875,1888.4917
+2025-04-05,"all unit costs | trip, inertia rule | k_em=4",59.4447,0,58.4897,24,3820.9977,0.7285,0.0,0.0,,1400.0
+2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=4",59.4766,0,59.0693,23,3820.9977,0.7212,0.0,0.0,740.4785,1945.2352
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",59.4036,0,58.4821,24,3820.9977,0.8292,0.0,0.0,,1400.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",59.4401,0,59.3041,0,3696.5331,0.9143,0.0,0.0,481.2012,4320.814
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",59.4289,0,59.304,0,3772.3043,1.0835,450.0,362.2994,1055.7129,3594.9639
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",59.4368,0,59.3282,0,3820.9977,1.1456,975.8626,612.7206,1414.5833,2373.1417
+2025-04-05,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",59.4445,0,58.4896,24,3820.9977,0.7287,0.0,0.0,,1400.0
+2025-04-05,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",59.4852,0,59.296,0,3820.9977,0.7158,0.0,0.0,367.6758,3245.7056
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",59.4907,0,59.3,0,3820.9977,0.7287,450.0,268.1907,693.6327,2153.638
+2025-04-05,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",59.4899,0,59.2988,0,3820.9977,0.7286,582.4275,284.0001,784.5759,2189.4937
+2025-04-07,v1.1 costs | conventional,59.0701,9,58.1802,10,3757.8361,1.8495,0.0,0.0,,1400.0
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=0",59.2938,1,58.4163,10,3757.8361,1.1237,0.0,0.0,,1400.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=0",59.3376,0,59.0003,10,3757.2329,0.825,0.0,0.0,856.2012,1912.7731
+2025-04-07,"v1.1 costs | trip, inertia rule | k_em=4",59.292,4,58.415,10,3757.8361,1.1385,0.0,0.0,,1400.0
+2025-04-07,"v1.1 costs | trip+fault, inertia rule | k_em=4",59.341,0,58.9976,10,3757.8361,0.825,0.0,0.0,867.1875,1913.0802
+2025-04-07,full fuel curve | conventional,59.0607,10,58.1613,11,3757.8361,1.9035,0.0,0.0,,1400.0
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=0",59.2945,1,58.4163,11,3757.8361,1.1237,0.0,0.0,,1400.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=0",59.3375,0,59.0003,10,3757.2329,0.825,0.0,0.0,856.2012,1912.7731
+2025-04-07,"full fuel curve | trip, inertia rule | k_em=4",59.2917,4,58.4143,10,3757.8361,1.1432,0.0,0.0,,1400.0
+2025-04-07,"full fuel curve | trip+fault, inertia rule | k_em=4",59.3395,0,58.997,10,3757.7976,0.825,0.0,0.0,866.4551,1913.0606
+2025-04-07,all unit costs | conventional,59.3775,0,58.4214,9,3757.8361,0.8983,0.0,0.0,,1400.0
+2025-04-07,"all unit costs | trip, inertia rule | k_em=0",59.3769,0,58.4213,9,3757.8361,0.8995,0.0,0.0,,1400.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",59.4226,0,59.0002,9,3757.7582,0.825,0.0,0.0,856.2012,1913.0405
+2025-04-07,"all unit costs | trip, inertia rule | k_em=4",59.4025,0,58.4263,9,3757.8361,0.8153,0.0,0.0,,1400.0
+2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=4",59.4159,0,59.0037,9,3757.8361,0.8151,0.0,0.0,851.0742,1913.0802
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=0",59.4089,0,58.4264,9,3757.8361,0.8146,0.0,0.0,,1400.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=0",59.3874,0,59.3046,0,3757.8361,0.8983,0.0,0.0,462.8906,4772.6969
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",59.3883,0,59.3047,0,3757.8361,0.8924,0.0,0.0,467.2852,4486.3653
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=0",59.3888,0,59.3045,0,3757.8361,0.8989,0.0,0.0,464.3555,4801.2068
+2025-04-07,"all unit costs | trip+3,800 MW load loss, inertia rule | k_em=4",59.415,0,58.429,9,3757.8361,0.7835,0.0,0.0,,1400.0
+2025-04-07,"all unit costs | trip+fault, frequency rule, no battery | k_em=4",59.4013,0,59.2942,1,3757.8361,0.8173,0.0,0.0,448.9746,3332.8188
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=4",59.4046,0,59.2949,1,3757.8361,0.8156,0.0,0.0,444.5801,3326.6693
+2025-04-07,"all unit costs | trip+fault, frequency rule, battery as needed | k_em=4",59.4048,0,59.2951,0,3757.8361,0.8153,0.0,0.0,443.8477,3325.5077

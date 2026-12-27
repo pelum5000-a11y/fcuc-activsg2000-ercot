@@ -1,0 +1,37 @@
+variant,day,case,hours_below_100,status,cost_k,fuel_k,start_k,gap_pct,spill_MWh,min_inertia_GWs,mean_units_on,ffr_max_MW,ffr_mean_MW,unserved_MWh,solve_s,extra_cost_pct
+half start-up costs,2025-03-06,all unit costs | conventional,24,Optimal,4313.516,4097.438,216.078,0.066,0.0,53.103,51.0,0.0,0.0,0.0,486.3,0.0
+half start-up costs,2025-03-06,"all unit costs | trip, inertia rule | k_em=0",0,Optimal,4667.791,4667.791,0.0,0.019,451.642,100.001,53.667,0.0,0.0,0.0,31.707,8.213
+half start-up costs,2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",0,Optimal,5808.187,5705.753,102.434,0.065,29684.728,123.183,75.167,0.0,0.0,0.0,14.371,34.651
+half start-up costs,2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",0,Optimal,5090.359,5036.05,54.309,0.08,22703.229,103.676,58.083,450.0,351.309,0.0,3.967,18.01
+half start-up costs,2025-04-05,all unit costs | conventional,24,Optimal,5618.475,5565.078,53.396,0.017,0.0,80.032,57.375,0.0,0.0,0.0,44.427,0.0
+half start-up costs,2025-04-05,"all unit costs | trip, inertia rule | k_em=0",0,Optimal,5735.925,5735.925,0.0,0.019,0.0,100.06,57.0,0.0,0.0,0.0,30.094,2.09
+half start-up costs,2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",0,Optimal,6277.913,6175.485,102.428,0.057,570.778,120.809,72.75,0.0,0.0,0.0,53.689,11.737
+half start-up costs,2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",0,Optimal,5817.986,5797.534,20.451,0.043,133.212,102.929,59.5,450.0,394.54,0.0,20.726,3.551
+half start-up costs,2025-04-07,all unit costs | conventional,9,Optimal,10037.059,9672.45,364.608,0.008,-0.0,97.09,86.792,0.0,0.0,0.0,37.698,0.0
+half start-up costs,2025-04-07,"all unit costs | trip, inertia rule | k_em=0",0,Optimal,10047.802,9696.352,351.451,0.091,-0.0,100.874,87.75,0.0,0.0,0.0,35.09,0.107
+half start-up costs,2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",0,Optimal,10209.976,10049.781,160.195,0.029,1409.544,132.649,95.0,0.0,0.0,0.0,72.21,1.723
+half start-up costs,2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",0,Optimal,10055.818,9735.722,320.096,0.048,12.933,105.254,88.542,450.0,166.134,0.0,92.034,0.187
+no minimum run times,2025-03-06,all unit costs | conventional,24,Time limit reached,4478.566,4247.857,230.709,0.13,0.0,60.441,47.25,0.0,0.0,0.0,600.811,0.0
+no minimum run times,2025-03-06,"all unit costs | trip, inertia rule | k_em=0",0,Optimal,4667.791,4667.791,0.0,0.019,451.642,100.001,53.583,0.0,0.0,0.0,32.547,4.225
+no minimum run times,2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",0,Optimal,5847.8,5780.214,67.586,0.08,45422.758,129.101,74.708,0.0,0.0,0.0,5.757,30.573
+no minimum run times,2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",0,Optimal,5104.928,5104.928,0.0,0.0,25911.146,111.225,61.0,450.0,276.306,0.0,6.632,13.986
+no minimum run times,2025-04-05,all unit costs | conventional,24,Optimal,5645.252,5639.758,5.494,0.021,0.0,90.227,57.042,0.0,0.0,0.0,55.185,0.0
+no minimum run times,2025-04-05,"all unit costs | trip, inertia rule | k_em=0",0,Optimal,5735.925,5735.925,0.0,0.018,0.0,100.06,57.0,0.0,0.0,0.0,20.323,1.606
+no minimum run times,2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",0,Optimal,6339.756,6257.045,82.71,0.006,1686.118,129.217,75.292,0.0,0.0,0.0,26.73,12.302
+no minimum run times,2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",0,Optimal,5824.56,5824.56,0.0,0.004,959.668,104.447,60.0,450.0,362.299,0.0,17.036,3.176
+no minimum run times,2025-04-07,all unit costs | conventional,0,Optimal,10325.126,9925.513,399.614,0.017,-0.0,119.317,93.75,0.0,0.0,0.0,38.395,0.0
+no minimum run times,2025-04-07,"all unit costs | trip, inertia rule | k_em=0",0,Optimal,10327.07,9936.916,390.154,0.036,-0.0,120.161,93.167,0.0,0.0,0.0,30.639,0.019
+no minimum run times,2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",0,Optimal,10346.446,10079.19,267.256,0.032,38.924,136.507,96.958,0.0,0.0,0.0,30.366,0.206
+no minimum run times,2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",0,Optimal,10325.126,9925.513,399.614,0.016,-0.0,119.317,93.75,126.17,16.231,0.0,27.8,0.0
+all gas units fast-start,2025-03-06,all unit costs | conventional,24,Optimal,4548.384,4530.519,17.865,0.031,0.0,92.841,51.125,0.0,0.0,0.0,21.97,0.0
+all gas units fast-start,2025-03-06,"all unit costs | trip, inertia rule | k_em=0",0,Optimal,4667.791,4667.791,0.0,0.02,451.642,100.001,53.667,0.0,0.0,0.0,26.555,2.625
+all gas units fast-start,2025-03-06,"all unit costs | trip+fault, inertia rule | k_em=0",0,Optimal,5854.258,5854.258,0.0,0.0,45144.197,134.816,77.0,0.0,0.0,0.0,9.514,28.711
+all gas units fast-start,2025-03-06,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",0,Optimal,5104.928,5104.928,0.0,0.0,25911.146,111.225,61.0,450.0,276.306,0.0,3.572,12.236
+all gas units fast-start,2025-04-05,all unit costs | conventional,24,Optimal,5645.375,5645.375,0.0,0.022,0.0,90.688,58.0,0.0,0.0,0.0,38.557,0.0
+all gas units fast-start,2025-04-05,"all unit costs | trip, inertia rule | k_em=0",0,Optimal,5735.925,5735.925,0.0,0.019,0.0,100.06,57.0,0.0,0.0,0.0,22.332,1.604
+all gas units fast-start,2025-04-05,"all unit costs | trip+fault, inertia rule | k_em=0",0,Optimal,6356.384,6356.384,0.0,0.001,3843.369,133.932,78.0,0.0,0.0,0.0,3.344,12.595
+all gas units fast-start,2025-04-05,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",0,Optimal,5824.56,5824.56,0.0,0.009,959.668,104.447,60.0,450.0,362.299,0.0,4.692,3.174
+all gas units fast-start,2025-04-07,all unit costs | conventional,0,Optimal,10451.27,10322.791,128.479,0.048,-0.0,152.386,101.625,0.0,0.0,0.0,40.12,0.0
+all gas units fast-start,2025-04-07,"all unit costs | trip, inertia rule | k_em=0",0,Optimal,10448.834,10325.971,122.863,0.025,-0.0,152.854,100.792,0.0,0.0,0.0,23.216,-0.023
+all gas units fast-start,2025-04-07,"all unit costs | trip+fault, inertia rule | k_em=0",0,Optimal,10453.299,10324.149,129.149,0.068,-0.0,152.67,100.583,0.0,0.0,0.0,41.557,0.019
+all gas units fast-start,2025-04-07,"all unit costs | trip+fault, frequency rule, battery up to 450 MW | k_em=0",0,Optimal,10454.681,10330.564,124.117,0.082,-0.0,153.069,101.333,0.0,0.0,0.0,41.817,0.033
