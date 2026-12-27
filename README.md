@@ -23,6 +23,19 @@ This repository tests frequency-constrained unit commitment (FCUC) with syntheti
 | `make_charts_frequency.py`, `charts/4_*.png` to `charts/6_*.png` | v1.1: frequency trajectories, hourly lowest frequency and the cost of the 3,800 MW case |
 | `fcuc_activsg2000_ercot_v1.1.ipynb` | v1.1: self-contained Colab notebook (code and data inside, nothing to upload) |
 | `make_notebook.py` | Builds the v1.1 notebook from the files above |
+| `fcuc_v12.py` | v1.2: scheduling model with the full fuel curve, start-up costs, minimum run times, ramps, battery fast response and the frequency rule |
+| `freq_v12.py` | v1.2: frequency model with a battery step, the check against measured ERCOT events, and the check of every schedule |
+| `sensitivity_v12.py` | v1.2: reruns key cases with other start-up and run-time assumptions |
+| `make_charts_v12.py`, `charts/7_*.png` to `charts/10_*.png` | v1.2: charts |
+| `data/unit_classes.csv` | v1.2: start-up costs, minimum times and ramps by unit class, from RTS-GMLC |
+| `data/frequency_rule.json` | v1.2: the linear frequency rule fitted to the frequency model |
+| `data/ercot_events.csv` | v1.2: 44 measured ERCOT frequency events, March 2022 to July 2023 |
+| `data/ercot_event_sources.csv` | v1.2: the ERCOT report each event comes from, with its address |
+| `results_v1.2/*_results.csv`, `*_hourly.csv` | v1.2: daily and hour-by-hour results for 23 cases a day |
+| `results_v1.2/frequency_check.csv`, `frequency_hourly.csv` | v1.2: lowest simulated frequency for every schedule and hour |
+| `results_v1.2/measured_events.csv`, `odessa_2022.csv` | v1.2: model against measured events |
+| `results_v1.2/sensitivity.csv` | v1.2: sensitivity runs |
+| `fcuc_activsg2000_ercot_v1.2.ipynb`, `make_notebook_v12.py` | v1.2: self-contained Colab notebook, and the script that builds it |
 
 ## Parameters
 
@@ -38,7 +51,7 @@ Locally: `pip install highspy numpy pandas`, then `python fcuc_ercot.py`. The sc
 
 Scenario A: the lowest inertia under conventional scheduling was 126.5 GW·s (6 March), 129.0 GW·s (5 April) and 128.3 GW·s (7 April), above all three ERCOT levels, so the inertia constraint changed nothing.
 
-Scenario B: conventional scheduling fell to 37.7, 71.3 and 60.6 GW·s. Holding 100 GW·s with synchronous units alone added 16.8%, 4.2% and 1.6% to daily cost. Emulated inertia of 4 s from wind removed the increase on 6 March and 5 April and about half of it on 7 April, a low-wind day. The model has no minimum run times or start-up costs, so these increases are likely overstated. See the technical note for the full discussion.
+Scenario B: conventional scheduling fell to 37.7, 71.3 and 60.6 GW·s. Holding 100 GW·s with synchronous units alone added 16.8%, 4.2% and 1.6% to daily cost. Emulated inertia of 4 s from wind removed the increase on 6 March and 5 April and about half of it on 7 April, a low-wind day. The model has no minimum run times or start-up costs, so these increases are overstated: version 1.2 below gives 3.9%, 1.6% and 0.0%. See the technical note for the full discussion.
 
 ## v1.1: several events every hour, and frequency response
 
@@ -77,8 +90,43 @@ Limits: the model treats the grid as a single frequency, so it cannot show fault
 
 Limits of the frequency model: one bus and one aggregate governor; the lag is calibrated rather than measured; droop, deadband (0.017 Hz), load damping (1% per 1%) and 1,400 MW of load resources are typical values, not ERCOT data; battery fast frequency response is not modelled separately.
 
+## v1.2: full unit costs, battery response and a test against measured events
+
+**Read this before using the v1.1 cost figures.** Version 1.1 left out the squared term of each unit's fuel curve and had no start-up costs or minimum run times. With all of them included, the extra cost of holding 100 GW·s with synchronous units alone falls from 16.8%, 4.2% and 1.6% to 3.9%, 1.6% and 0.0% on the three days. The 6 March figure depends on the start-up data: it ranges from 2.6% to 8.2% in the sensitivity runs. Version 1.1 also said that a 3,800 MW load loss is a rate-of-change risk and not an over-frequency risk. That was wrong: ERCOT treats 60.4 Hz as the point where cascading outages become possible, and the modelled peak was above it in every case.
+
+What version 1.2 adds:
+
+- **Full unit costs.** The quadratic fuel curve in the case file, plus warm-start fuel cost, minimum up and down times and ramp limits taken from the RTS-GMLC data set by unit type and size. The day is cyclic: hour 0 follows hour 23. Two hydro units with zero output no longer count towards inertia.
+- **Battery fast frequency response (FFR).** A step at 59.85 Hz, full within 0.25 s, as in ERCOT's FFR service. ERCOT caps FFR at 450 MW, so cases are run with no battery, up to 450 MW, and as much as needed. Battery payments are not in the costs.
+- **A frequency rule.** Instead of scaling inertia with the size of the event, the scheduler holds the fault event at or above 59.3 Hz directly, trading inertia, governor reserve, battery response and curtailment. The rule is eight linear planes fitted to 6,000 runs of the frequency model.
+- **A test against measured events.** The frequency model, with nothing refitted, is compared with 44 ERCOT events from March 2022 to July 2023 and with Odessa, 4 June 2022.
+
+Run `python fcuc_v12.py`, then `python freq_v12.py`, `python sensitivity_v12.py` and `python make_charts_v12.py`. The scripts expect `case_ACTIVSg2000.m` from MATPOWER in the same folder. The v1.2 notebook in Colab downloads it, and its quick mode runs one day.
+
+### Main results
+
+Extra daily cost against conventional scheduling, with all unit costs. The fault loses 1,354 MW plus 10% of wind and solar output.
+
+| What the schedule holds | 6 March | 5 April | 7 April | Lowest frequency after the fault |
+| --- | --- | --- | --- | --- |
+| Generator trip only (100 GW·s) | 3.9% | 1.6% | 0.0% | 57.67 Hz |
+| Trip and fault, v1.1 rule (more inertia only) | 30.1% | 12.3% | 0.1% | 59.00 Hz |
+| Trip and fault at 59.3 Hz, no battery | 23.5% | 8.4% | 0.0% | 59.30 Hz |
+| Trip and fault at 59.3 Hz, battery up to 450 MW | 13.6% | 3.2% | 0.0% | 59.30 Hz |
+| Trip and fault at 59.3 Hz, battery as needed | 3.9% | 1.6% | 0.0% | 59.30 Hz |
+
+- With batteries as needed, covering the fault costs no more than covering the generator trip alone. That takes up to 1,346 MW on 6 March, 976 MW on 5 April and none on 7 April: three times ERCOT's cap on the windiest day.
+- With 4 s of emulated inertia from wind and up to 450 MW of battery response, the fault costs 1.0%, 0.0% and 0.0%.
+- Conventional scheduling with full unit costs keeps more plant online. It falls below 100 GW·s in 24, 24 and 0 hours (24, 24 and 10 in v1.1), and its lowest inertia is 68.2, 90.7 and 125.5 GW·s.
+- **Sensitivity.** Halving start-up costs raises the 6 March figures to 8.2% (generator trip) and 18.0% (fault, battery up to 450 MW, no emulated inertia). Removing minimum run times, or treating every gas unit as a small turbine, changes them by at most 1.4 points.
+- **Model against measurement.** On the 44 smaller events the mean absolute error is 0.018 Hz, about a fifth of the average fall of 0.093 Hz, and the model shows too small a fall in 36 of them. Inertia in these events was 130 to 387 GW·s, so none of them tests the model at 100 GW·s. On Odessa, with the inertia ERCOT reported (311 GW·s), it shows too large a fall: a low of 59.61 Hz against 59.70 Hz measured.
+- **Battery check.** With 450 MW of FFR in place of load resources, the model's critical inertia falls from 100 to 87.9 GW·s. ERCOT's own figure is 88 GW·s.
+
+Limits: one bus and one frequency; three days; unit data borrowed from RTS-GMLC by type and size; warm-start fuel only, with no wear cost; battery energy limits and payments not modelled; emulated inertia from wind only. The over-frequency side of the model gives higher peaks than ERCOT's study, so its peaks should not be quoted as forecasts.
+
 ## Changelog
 
+- 1.2.0 (27 December 2026): corrects the fuel cost curve and the reading of large load losses; adds start-up costs, minimum run times and ramps, battery fast response, a direct frequency rule, a test against measured ERCOT events, sensitivity runs and a new notebook.
 - 1.1.0 (24 December 2026): checks every hour against a generator trip, a fault with inverter ride-through failure, and data-centre load losses of 1,500 MW and 3,800 MW; adds a frequency response model for every hour and event, charts, and a self-contained Colab notebook.
 - 1.0.0 (16 December 2026): first release.
 
@@ -91,6 +139,12 @@ Limits of the frequency model: one bus and one aggregate governor; the lag is ca
 - 3,800 MW load loss, July 2026: M. Lauby (NERC), "Reliability impacts and risks with large load integration", FERC/NRC joint meeting, 22 October 2026.
 - Load resources on under-frequency relays trip at 59.7 Hz with full response in 30 cycles: P. Du (ERCOT) et al., "Stability impact of providing frequency response from IBRs in lower inertia regions", ESIG, 26 October 2022.
 - 59.4 Hz nadir criterion: GE and ERCOT, RRS-PFR study stakeholder presentation, March 2024.
+
+- RTS-GMLC: C. Barrows et al., "The IEEE Reliability Test System: a proposed 2019 update," IEEE Transactions on Power Systems, vol. 35, no. 1, 2020, doi: 10.1109/TPWRS.2019.2925557. Data: github.com/GridMod/RTS-GMLC, `gen.csv`.
+- Measured events: the frequency events tables in 11 ERCOT Monthly Operations Reports: March, April and June to November 2022, and May to July 2023 (addresses in `data/ercot_event_sources.csv`). The 44 events are every event in those tables where frequency fell, apart from Odessa, which is tested on its own. Three events where frequency rose are left out.
+- Odessa 2022: inertia, load, loss and measured frequency from the ERCOT Monthly Operations Report for June 2022; generator reserve, load resources and time to the lowest point from NERC and Texas RE, "2022 Odessa Disturbance", December 2022.
+- FFR settings, 450 MW cap and 88 GW·s: N. Mago (ERCOT), "ERCOT's experience: frequency response performance", U.S. Department of Energy i2X FIRST meeting, 26 November 2024; ERCOT, Item 15, Board of Directors, September 2025.
+- 60.4 Hz and the 3,200 MW load-loss limit: P. Gravois (ERCOT), "QSA results and large load IROL mitigation plans", Large Load Working Group, 17 September 2026.
 
 ## Related work
 
